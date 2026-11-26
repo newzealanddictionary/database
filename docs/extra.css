@@ -16,8 +16,27 @@ h5 {
     color: #343131;
 }
 
-a:visited {
-    color: #B2A67F;
+/* Gold visited links only in page content */
+.rst-content a:visited {
+  color: #B2A67F;
+}
+
+/* Keep sidebar navigation colours stable */
+.wy-menu-vertical a,
+.wy-menu-vertical a:visited {
+  color: #d9d9d9;
+}
+
+/* Active/current navigation item */
+.wy-menu-vertical li.current > a,
+.wy-menu-vertical li.current > a:visited {
+  color: #343131;
+}
+
+/* NZDC title remains gold */
+.wy-side-nav-search > a,
+.wy-side-nav-search > a:visited {
+  color: #B2A67F !important;
 }
 
 .wy-nav-top {
@@ -118,6 +137,10 @@ a {
   padding-bottom: 2rem;
 }
 
+footer {
+  display: none !important;
+}
+
 /* /* =========================================================
    NZDC: disable accidental inline-code presentation
    Historical quotations use backticks as quotation marks.
@@ -155,4 +178,37 @@ a {
   background: transparent !important;
   font-family: inherit !important;
   font-size: inherit !important;
+}
+
+/* =========================================================
+   NZDC main content width
+   Wider on modern desktop, responsive on smaller screens
+   ========================================================= */
+
+.wy-nav-content {
+  max-width: 1180px !important;
+  width: auto;
+}
+
+/* Keep comfortable page margins */
+.wy-nav-content-wrap {
+  background: #edf0f2;
+}
+
+/* Tablet / smaller desktop */
+@media screen and (max-width: 1200px) {
+  .wy-nav-content {
+    max-width: none !important;
+    width: auto;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .wy-nav-content {
+    max-width: none !important;
+    width: auto;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
 }
