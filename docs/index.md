@@ -7,9 +7,8 @@ The New Zealand Dictionary Centre is based in Wellington, where there are valuab
   </p><p>
 The New Zealand Dictionary Centre was established at a time of significant advances in the technology to support lexicography. Victoria University is widely known for its work in the compilation and analysis of large electronic databases for the study of English. The Centre makes use of these large collections of spoken and written New Zealand English in electronic corpora to further its research aims.
   </p><p>
-The New Zealand Dictionary Centre has an extensive reference library and direct access to citations for words which are being processed but which have not yet been published in the Oxford English Dictionary. The Centre is in contact with Oxford and the Australian National Dictionary Centre and can rapidly check or verify the origin and use of particular words. Read about recent changes to <a href="http://www.victoria.ac.nz/lals/centres-and-institutes/dictionary-centre/about-us/new-zealand-english-in-the-21st-century">New Zealand English in the 21st century</a>.
-  </p><p>
-The Centre holds an extensive database of subjects for school research projects in New Zealand English. These are currently available by contacting <a href="mailto:dianne.bardsley@vuw.ac.nz">dianne.bardsley@vuw.ac.nz</a> and will shortly be available on the Centre's webpages.
+The New Zealand Dictionary Centre has an extensive reference library and direct access to citations for words which are being processed but which have not yet been published in the Oxford English Dictionary. The Centre is in contact with Oxford and the Australian National Dictionary Centre and can rapidly check or verify the origin and use of particular words. Read about changes to <a href="http://www.victoria.ac.nz/lals/centres-and-institutes/dictionary-centre/about-us/new-zealand-english-in-the-21st-century">New Zealand English in the 21st century</a>.
+
   </p><p>
 <a href="http://www.victoria.ac.nz/lals/centres-and-institutes/dictionary-centre" class="btn btn-primary btn-large">Learn more »</a>
   </p>
