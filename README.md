@@ -2,8 +2,6 @@
 
 This repository implements the New Zealand Dictionary Centre (NZDC) database as a **static, Git-backed dictionary website**. It deliberately avoids a conventional runtime database: Markdown files are the canonical content store, Git provides versioning and editorial history, MkDocs generates the site, Lunr provides client-side search, and GitHub Actions builds and deploys the published site to GitHub Pages.
 
-This guide is aimed at a co-developer comfortable with Python, computational linguistics, corpus processing, regular expressions, Git, and command-line tooling.
-
 ---
 
 ## 1. Architecture at a glance
