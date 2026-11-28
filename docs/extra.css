@@ -240,3 +240,21 @@ footer {
     overflow: visible;
   }
 }
+
+@media screen and (max-width: 768px) {
+
+  .wy-nav-top {
+    position: sticky !important;
+    top: 0;
+    z-index: 2000;
+
+    background: #115737 !important;
+
+    border-bottom: 1px solid
+      rgba(0, 0, 0, 0.2);
+
+    box-shadow:
+      0 2px 5px
+      rgba(0, 0, 0, 0.12);
+  }
+}
