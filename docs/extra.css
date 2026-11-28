@@ -249,6 +249,22 @@ footer {
   }
 }
 
+/* =========================================================
+   NZDC mobile anchor offset
+   ========================================================= */
+
+@media screen and (max-width: 768px) {
+
+  :target,
+  .rst-content h1,
+  .rst-content h2,
+  .rst-content h3,
+  .rst-content h4,
+  .rst-content h5,
+  .rst-content h6 {
+    scroll-margin-top: 80px;
+  }
+}
 
   /*
    * Prevent ancestors from interfering with sticky positioning.
