@@ -212,3 +212,31 @@ footer {
     padding-right: 1.25rem;
   }
 }
+
+/* =========================================================
+   NZDC mobile sticky navigation header
+   ========================================================= */
+
+@media screen and (max-width: 768px) {
+
+  .wy-nav-top {
+    position: sticky !important;
+    top: 0;
+    z-index: 2000;
+
+    background: #115737 !important;
+
+    /* iPhone safe-area support */
+    padding-top: max(
+      0.4045em,
+      env(safe-area-inset-top)
+    );
+  }
+
+  /*
+   * Prevent ancestors from interfering with sticky positioning.
+   */
+  .wy-nav-content-wrap {
+    overflow: visible;
+  }
+}
