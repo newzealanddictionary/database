@@ -249,30 +249,35 @@ footer {
   }
 }
 
-/* =========================================================
-   NZDC mobile anchor offset
-   ========================================================= */
-
+/* Mobile anchor positioning beneath fixed NZDC toolbar */
 @media screen and (max-width: 768px) {
 
-  :target,
   .rst-content h1,
   .rst-content h2,
   .rst-content h3,
   .rst-content h4,
   .rst-content h5,
   .rst-content h6 {
-    scroll-margin-top: 80px;
+    scroll-margin-top: 82px;
+  }
+
+  .rst-content h1:target::before,
+  .rst-content h2:target::before,
+  .rst-content h3:target::before,
+  .rst-content h4:target::before,
+  .rst-content h5:target::before,
+  .rst-content h6:target::before {
+    content: "";
+    display: block;
+
+    height: 82px;
+    margin-top: -82px;
+
+    visibility: hidden;
+    pointer-events: none;
   }
 }
 
-  /*
-   * Prevent ancestors from interfering with sticky positioning.
-   */
-  .wy-nav-content-wrap {
-    overflow: visible;
-  }
-}
 
 @media screen and (max-width: 768px) {
 
