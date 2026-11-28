@@ -214,24 +214,41 @@ footer {
 }
 
 /* =========================================================
-   NZDC mobile sticky navigation header
+   NZDC mobile fixed navigation header
    ========================================================= */
 
 @media screen and (max-width: 768px) {
 
+  /* Keep mobile menu bar permanently visible */
   .wy-nav-top {
-    position: sticky !important;
+    position: fixed !important;
+
     top: 0;
-    z-index: 2000;
+    left: 0;
+    right: 0;
+
+    width: 100%;
+    z-index: 9999;
 
     background: #115737 !important;
 
-    /* iPhone safe-area support */
-    padding-top: max(
-      0.4045em,
-      env(safe-area-inset-top)
-    );
+    border-bottom:
+      1px solid rgba(0, 0, 0, 0.20);
+
+    box-shadow:
+      0 2px 5px rgba(0, 0, 0, 0.14);
   }
+
+  /*
+   * Fixed elements leave normal page flow.
+   * Add equivalent space above the content so
+   * Overview / breadcrumbs are not hidden underneath.
+   */
+  .wy-nav-content-wrap {
+    padding-top: 58px;
+  }
+}
+
 
   /*
    * Prevent ancestors from interfering with sticky positioning.
