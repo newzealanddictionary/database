@@ -105,3 +105,10 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Audit dictionary markup
+        shell: bash
+        run: |
+          python scripts/audit-dictionary-markup.py \
+            --exclude-legacy-links \
+            --summary-only
