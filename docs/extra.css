@@ -203,12 +203,120 @@ footer {
   }
 }
 
-/* Mobile */
+/* =========================================================
+   NZDC MOBILE LAYOUT
+   ========================================================= */
+
 @media screen and (max-width: 768px) {
-  .wy-nav-content {
-    max-width: none !important;
-    width: auto;
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
+
+  /* Fixed top navigation */
+  .wy-nav-top {
+    position: fixed !important;
+
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+
+    width: 100% !important;
+
+    z-index: 9999 !important;
+
+    background: #115737 !important;
+
+    border-bottom:
+      1px solid rgba(0, 0, 0, 0.20);
+
+    box-shadow:
+      0 2px 5px rgba(0, 0, 0, 0.14);
+  }
+
+  /* Space for fixed toolbar */
+  .wy-nav-content-wrap {
+    padding-top: 58px !important;
+    scroll-padding-top: 90px;
+  }
+
+  /* Navigation drawer above toolbar */
+  .wy-nav-side {
+    z-index: 10000;
+  }
+
+  /* Offset fragment/headword navigation */
+  html,
+  body {
+    scroll-padding-top: 90px;
+  }
+
+  .rst-content h1,
+  .rst-content h2,
+  .rst-content h3,
+  .rst-content h4,
+  .rst-content h5,
+  .rst-content h6 {
+    scroll-margin-top: 90px;
   }
 }
+
+  }
+}
+
+
+@media screen and (max-width: 768px) {
+
+  .wy-nav-top {
+    position: sticky !important;
+    top: 0;
+    z-index: 2000;
+
+    background: #115737 !important;
+
+    border-bottom: 1px solid
+      rgba(0, 0, 0, 0.2);
+
+    box-shadow:
+      0 2px 5px
+      rgba(0, 0, 0, 0.12);
+  }
+}
+
+/* =========================================================
+   NZDC dictionary navigation context
+   ========================================================= */
+
+/* Stable colours for selected navigation */
+.wy-menu-vertical li.current > a,
+.wy-menu-vertical li.current > a:visited {
+  color: #343131 !important;
+}
+
+/* Only the active alphabetical subdivision is sticky */
+.wy-menu-vertical li.nzdc-active-range > a,
+.wy-menu-vertical li.nzdc-active-range > a:visited {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 40;
+
+  background: #c9c9c9 !important;
+  color: #343131 !important;
+
+  font-weight: 700;
+
+  border-top: 1px solid #b5b5b5;
+  border-bottom: 1px solid #b5b5b5;
+}
+
+.wy-menu-vertical li.nzdc-active-range > a:hover,
+.wy-menu-vertical li.nzdc-active-range > a:focus {
+  background: #bdbdbd !important;
+  color: #115737 !important;
+}
+
+@media screen and (max-width: 768px) {
+
+  /* One scrolling surface on touch devices */
+  .wy-menu-vertical .nzdc-headword-nav {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}
+
