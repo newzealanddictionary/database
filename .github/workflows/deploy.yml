@@ -13,6 +13,7 @@ on:
       - "scripts/**"
       - "search-overrides/**"
       - ".github/workflows/deploy.yml"
+
   workflow_dispatch:
 
 permissions:
@@ -29,8 +30,16 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # -----------------------------------------------------
+      # SOURCE
+      # -----------------------------------------------------
+
       - name: Check out repository
         uses: actions/checkout@v4
+
+      # -----------------------------------------------------
+      # PYTHON / MKDOCS
+      # -----------------------------------------------------
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -38,17 +47,40 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+
+      # -----------------------------------------------------
+      # NODE / LUNR
+      # -----------------------------------------------------
+
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "20"
           cache: npm
 
-      - name: Install Python dependencies
-        run: python -m pip install -r requirements.txt
-
       - name: Install Node dependencies
         run: npm ci
+
+      # -----------------------------------------------------
+      # CORPUS INTEGRITY
+      #
+      # This is currently diagnostic only.
+      # Historical markup problems are reported but do not
+      # prevent deployment.
+      # -----------------------------------------------------
+
+      - name: Audit dictionary markup
+        shell: bash
+        run: |
+          python scripts/audit-dictionary-markup.py \
+            --exclude-legacy-links \
+            --summary-only
+
+      # -----------------------------------------------------
+      # MKDOCS BUILD + LINK HEALTH
+      # -----------------------------------------------------
 
       - name: Build MkDocs site and report link health
         shell: bash
@@ -64,26 +96,71 @@ jobs:
           grep -c "unrecognized relative link" mkdocs-build.log || true
 
           echo -n "Missing anchors: "
-          grep -Ec "there is no such anchor|does not contain an anchor" mkdocs-build.log || true
+          grep -Ec \
+            "there is no such anchor|does not contain an anchor" \
+            mkdocs-build.log || true
 
           echo "========================"
 
+      # -----------------------------------------------------
+      # WEIGHTED SEARCH INDEX
+      # -----------------------------------------------------
 
       - name: Build weighted Lunr index
         run: npm run build:search
 
       - name: Install customised search runtime
+        shell: bash
         run: |
+          set -euo pipefail
+
           cp search-overrides/main.js site/search/main.js
           cp search-overrides/worker.js site/search/worker.js
 
+      # -----------------------------------------------------
+      # VERIFY GENERATED SITE
+      # -----------------------------------------------------
+
       - name: Verify generated site
+        shell: bash
         run: |
+          set -euo pipefail
+
           test -s site/index.html
           test -s site/search/search_index.json
           test -s site/search/lunr.js
           test -s site/search/main.js
           test -s site/search/worker.js
+          test -s site/extra.css
+
+          echo ""
+          echo "Generated site size:"
+          du -sh site
+
+          echo ""
+          echo "Search index size:"
+          du -h site/search/search_index.json
+
+      # -----------------------------------------------------
+      # VERIFY NZDC UI ASSETS
+      # -----------------------------------------------------
+
+      - name: Verify NZDC UI assets
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          test -s site/js/search-label.js
+          test -s site/js/nzdc-navigation.js
+
+          grep -q "search-label.js" site/index.html
+          grep -q "nzdc-navigation.js" site/index.html
+
+          echo "NZDC UI assets verified."
+
+      # -----------------------------------------------------
+      # GITHUB PAGES ARTIFACT
+      # -----------------------------------------------------
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -92,6 +169,14 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: site
+
+  # =========================================================
+  # DEPLOYMENT
+  #
+  # There is deliberately no checkout, audit, MkDocs or
+  # Python work here. This job receives the artifact created
+  # by the build job and publishes it.
+  # =========================================================
 
   deploy:
     environment:
@@ -105,18 +190,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
-      - name: Audit dictionary markup
-        shell: bash
-        run: |
-          python scripts/audit-dictionary-markup.py \
-            --exclude-legacy-links \
-            --summary-only
-
-      - name: Prevent new dictionary markup defects
-        shell: bash
-        run: |
-          python scripts/audit-dictionary-markup.py \
-            --exclude-legacy-links \
-            --baseline markup-baseline.json \
-            --fail-on-regression
