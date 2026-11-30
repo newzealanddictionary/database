@@ -112,3 +112,11 @@ jobs:
           python scripts/audit-dictionary-markup.py \
             --exclude-legacy-links \
             --summary-only
+
+      - name: Prevent new dictionary markup defects
+        shell: bash
+        run: |
+          python scripts/audit-dictionary-markup.py \
+            --exclude-legacy-links \
+            --baseline markup-baseline.json \
+            --fail-on-regression
