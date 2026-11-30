@@ -280,44 +280,43 @@ footer {
 }
 
 /* =========================================================
-   NZDC sticky dictionary navigation context
+   NZDC dictionary navigation context
    ========================================================= */
 
-.wy-menu-vertical li.nzdc-active-letter > a {
-  position: sticky;
-  top: 0;
-  z-index: 30;
-
-  background: #ffffff;
-  border-bottom: 1px solid #d6d6d6;
-
-  font-weight: 700;
+/* Stable colours for selected navigation */
+.wy-menu-vertical li.current > a,
+.wy-menu-vertical li.current > a:visited {
+  color: #343131 !important;
 }
 
-.wy-menu-vertical li.nzdc-active-range > a {
-  position: sticky;
-  top: 42px;
-  z-index: 29;
+/* Only the active alphabetical subdivision is sticky */
+.wy-menu-vertical li.nzdc-active-range > a,
+.wy-menu-vertical li.nzdc-active-range > a:visited {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 40;
 
-  background: #d3d3d3;
-  border-bottom: 1px solid #bbbbbb;
+  background: #c9c9c9 !important;
+  color: #343131 !important;
 
   font-weight: 700;
+
+  border-top: 1px solid #b5b5b5;
+  border-bottom: 1px solid #b5b5b5;
+}
+
+.wy-menu-vertical li.nzdc-active-range > a:hover,
+.wy-menu-vertical li.nzdc-active-range > a:focus {
+  background: #bdbdbd !important;
+  color: #115737 !important;
 }
 
 @media screen and (max-width: 768px) {
 
-  .wy-menu-vertical li.nzdc-active-letter > a,
-  .wy-menu-vertical li.nzdc-active-range > a {
-    min-height: 42px;
-    padding-top: 9px;
-    padding-bottom: 9px;
-  }
-
-  /* Avoid nested scroll areas on touch devices */
+  /* One scrolling surface on touch devices */
   .wy-menu-vertical .nzdc-headword-nav {
-    max-height: none;
-    overflow-y: visible;
+    max-height: none !important;
+    overflow: visible !important;
   }
 }
 
