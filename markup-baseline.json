@@ -1,0 +1,102 @@
+{
+  "total_findings": 22229,
+  "affected_entries": 9005,
+  "safe_fix_candidates": 27,
+  "by_severity": {
+    "HIGH": 354,
+    "MEDIUM": 288,
+    "LOW": 21587
+  },
+  "by_category": {
+    "alphabetical-outlier-heading": 1057,
+    "orphan-closing-html-tag": 268,
+    "prose-parsed-as-inline-code": 7124,
+    "sentence-like-heading": 18,
+    "suspicious-long-heading": 13,
+    "unclosed-html-tag": 343,
+    "unmatched-backtick-line": 13406
+  },
+  "files_with_findings": 75,
+  "top_files": [
+    [
+      "sa-sho.md",
+      967
+    ],
+    [
+      "sho-spa.md",
+      943
+    ],
+    [
+      "b-bla.md",
+      862
+    ],
+    [
+      "bla-bri.md",
+      842
+    ],
+    [
+      "spa-sys.md",
+      783
+    ],
+    [
+      "per-pop.md",
+      766
+    ],
+    [
+      "bri-byo.md",
+      685
+    ],
+    [
+      "con-cyp.md",
+      641
+    ],
+    [
+      "m-mar.md",
+      594
+    ],
+    [
+      "t-ten.md",
+      580
+    ],
+    [
+      "pop-pyo.md",
+      577
+    ],
+    [
+      "ten-tot.md",
+      540
+    ],
+    [
+      "p-per.md",
+      536
+    ],
+    [
+      "chi-con.md",
+      528
+    ],
+    [
+      "tot-tyr.md",
+      514
+    ],
+    [
+      "hom-hyp.md",
+      493
+    ],
+    [
+      "h-hea.md",
+      473
+    ],
+    [
+      "wen-wil.md",
+      438
+    ],
+    [
+      "c-chi.md",
+      434
+    ],
+    [
+      "go-gra.md",
+      425
+    ]
+  ]
+}
