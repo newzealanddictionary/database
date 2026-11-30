@@ -278,3 +278,46 @@ footer {
       rgba(0, 0, 0, 0.12);
   }
 }
+
+/* =========================================================
+   NZDC sticky dictionary navigation context
+   ========================================================= */
+
+.wy-menu-vertical li.nzdc-active-letter > a {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+
+  background: #ffffff;
+  border-bottom: 1px solid #d6d6d6;
+
+  font-weight: 700;
+}
+
+.wy-menu-vertical li.nzdc-active-range > a {
+  position: sticky;
+  top: 42px;
+  z-index: 29;
+
+  background: #d3d3d3;
+  border-bottom: 1px solid #bbbbbb;
+
+  font-weight: 700;
+}
+
+@media screen and (max-width: 768px) {
+
+  .wy-menu-vertical li.nzdc-active-letter > a,
+  .wy-menu-vertical li.nzdc-active-range > a {
+    min-height: 42px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+
+  /* Avoid nested scroll areas on touch devices */
+  .wy-menu-vertical .nzdc-headword-nav {
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+
