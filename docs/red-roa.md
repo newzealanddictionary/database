@@ -5752,7 +5752,7 @@
 
 ### river gurnard
  
- <i>n.</i> <i>Leptoscopus macropygus<i>, stargazer.
+ <i>n.</i> <i>Leptoscopus macropygus</i>, stargazer.
 
 >  <b>DOOGUE & MORELAND</b> STARGAZER ... <i>Other names: Leptoscopus macropygus</i>; river gurnard, mud gurnard, flat-head gurnard, mud grubber. <i>(1966,Sea Anglers' Guide,262</i>)
 

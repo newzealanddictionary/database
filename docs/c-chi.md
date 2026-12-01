@@ -4204,23 +4204,23 @@
  
  <i>n.</i> [both one the ground sharks and a general term applied to whale sharks]
 
->  <i>haloscyllium isabella <i> aterre. The carpet- shark ... is common in the harbour and along the coast. <i>(1913,TrNZI,45/235</i>) [NOTES: (Thomson, Otago)]
+>  <i>haloscyllium isabella </i> aterre. The carpet- shark ... is common in the harbour and along the coast. <i>(1913,TrNZI,45/235</i>) [NOTES: (Thomson, Otago)]
 
 >  <i> 3. Cephaloscyllium laticeps Dumeril. Carpet Shark. <i>(1929,TrNZI,60/139</i>) [NOTES: (Young)]
 
->  <i> Cephaloscyllium sabella:<i> Carpet-shark. <i>(1936,Handbook for New Zealand, The,71</i>)
+>  <i> Cephaloscyllium sabella:</i> Carpet-shark. <i>(1936,Handbook for New Zealand, The,71</i>)
 
->  <i> Cephaloscyllium sabella <i> (Broussonet). Carpet shark (ground shark). <i>(1938,TrRSNZ,68/400</i>) [NOTES: Graham Fishes of Otago Harbour]
+>  <i> Cephaloscyllium sabella </i> (Broussonet). Carpet shark (ground shark). <i>(1938,TrRSNZ,68/400</i>) [NOTES: Graham Fishes of Otago Harbour]
 
 >  <b>GRAHAM</b> Carpet Shark <i> Cephaloscyllium isabella <i> (Bonnaterre) (Syn. <i> Scyllium lima <i> Richardson) <i>(1956,NZ Fishes: An Identification Guide,397</i>) [NOTES: 1955 Whitley Namelist in 1956 Graham NZ Fishes 397]
 
->  <b>GRAHAM</b> CARPET SHARK (PEKAPEKA) <i> Cephaloscyllium isabella <i> (Bonnaterre) ... It is known in Australia as the Draughtsboard Shark. <i>(1956,NZ Fishes: An Identification Guide,66</i>)
+>  <b>GRAHAM</b> CARPET SHARK (PEKAPEKA) <i> Cephaloscyllium isabella </i> (Bonnaterre) ... It is known in Australia as the Draughtsboard Shark. <i>(1956,NZ Fishes: An Identification Guide,66</i>)
 
->  <b>WILLIAMS</b> <i> Pekapeka, ...Cephaloscyllium isabellum, carpet shark.<i> <i>(1957,Dictionary of the Maori Language,275</i>)
+>  <b>WILLIAMS</b> <i> Pekapeka, ...Cephaloscyllium isabellum, carpet shark.</i> <i>(1957,Dictionary of the Maori Language,275</i>)
 
->  <b>McLINTOCK</b> Carpet shark Pekapeka, <i> Cephaloscyllium isabellum <i> <i>(1966,Encyclopaedia of New Zealand, An,3/705-712</i>)
+>  <b>McLINTOCK</b> Carpet shark Pekapeka, <i> Cephaloscyllium isabellum </i> <i>(1966,Encyclopaedia of New Zealand, An,3/705-712</i>)
 
->  <b>DOOGUE & MORELAND</b> SWELL SHARK ... <i> Othe names: Cephaloscyllium isabellum <i>; carpet shark; draughtsboard shark (Australia); pekapeka (Maori). <i>(1966,Sea Anglers' Guide,188</i>)
+>  <b>DOOGUE & MORELAND</b> SWELL SHARK ... <i> Othe names: Cephaloscyllium isabellum </i>; carpet shark; draughtsboard shark (Australia); pekapeka (Maori). <i>(1966,Sea Anglers' Guide,188</i>)
 
 >  [species name] carpet shark .. [scientific name] <i> Cephaloscyllium isabella </i>.. [other name(s)] <i>(Jul 23, 1986,Codes for Species in NZ Waters</i>)
 
@@ -4232,9 +4232,9 @@
 
 >  The carpet-shark, <i> Cephaloscyllium sabella, was first listed from new Zealand by Hutton ... under the name Scyllium laticeps. <i> <i>Ibid.</i> 265 Fig. 8. - Carpet-shark, <i> Cephaloscyllium sabella.<i> <i>(1924,NZ Journal of Science & Technology,6/264</i>) [NOTES: (Phillipps)]
 
->  <b>SPEIGHT</b> ... the rather flat headed, broadly mottled Carpet Shark or Cat Shark .. (<i> Cephaloscyllium isabella <i>) does not seem to grow much more than three feet in length. <i>(1927,Natural History of Canterbury,192</i>) [NOTES: 1927 Archey `Native Fishes of Canterbury' in Speight et al. Natural History of Canterbury 192]
+>  <b>SPEIGHT</b> ... the rather flat headed, broadly mottled Carpet Shark or Cat Shark .. (<i> Cephaloscyllium isabella </i>) does not seem to grow much more than three feet in length. <i>(1927,Natural History of Canterbury,192</i>) [NOTES: 1927 Archey `Native Fishes of Canterbury' in Speight et al. Natural History of Canterbury 192]
 
->  <b>PHILLIPPS</b> <i> Cephaloscyllium sabella <i>(Broussenet). CARPET-SHARK. <i>(1927,Bibliography of NZ Fishes,8,1971 ed.</i>)
+>  <b>PHILLIPPS</b> <i> Cephaloscyllium sabella </i>(Broussenet). CARPET-SHARK. <i>(1927,Bibliography of NZ Fishes,8,1971 ed.</i>)
 
 >  <b>DOOGUE & MORELAND</b> <i>Other names: Cephaloscyllium isabellum</i>; carpet shark; draughtsboard shark (Australia); pekapeka (Maori). <i>(1966,Sea Anglers' Guide,188</i>)
 
@@ -6478,7 +6478,7 @@
 
 >  <b>Martin</b> The name CELERY PINE in common usage is almost restricted to Phyllocladus alpinus, the others being called tanekaha and toatoa, ... This celery pine or MOUNTAIN TOATOA is an abundant plant in subalpine beech forests ... <i>(1961,Flora NZ,171,1929 ed.</i>)
 
->  <b>HOOKER</b> The `Celery-leaved Pines' [Gen. <i>Phyllocladus<i>] are natives of New Zealand, Tasmania, and the mountains of Borneo; ... <i>(1853,Flora NZ,I Flowering Plants 234</i>)
+>  <b>HOOKER</b> The `Celery-leaved Pines' [Gen. <i>Phyllocladus</i>] are natives of New Zealand, Tasmania, and the mountains of Borneo; ... <i>(1853,Flora NZ,I Flowering Plants 234</i>)
 
 >  Toa toa (<i>Phyllocladus alpinus</i>). Celery leaved Pine. A small tree, common on the central mountains, ... <i>Ibid.</i> 49 Celery-leaved Pine. Phylloclades alpinus, Hook. f. <i>(1869,TrNZI,1/iii/32</i>) [NOTES: (Buchanan Botany Otago)]
 
@@ -7011,7 +7011,7 @@
  
  <i>n.</i>
 
->  <i>cestrum, orange [s] Cestrum aurantiacum </i>Lindl. <i>Ibid.</i> 55 <i>orange cestrum [s] Cestrum aurantiacum<i> Lindl. <i>(1969,Standard Common Names for Weeds,12</i>)
+>  <i>cestrum, orange [s] Cestrum aurantiacum </i>Lindl. <i>Ibid.</i> 55 <i>orange cestrum [s] Cestrum aurantiacum</i> Lindl. <i>(1969,Standard Common Names for Weeds,12</i>)
 
 ### chaff house
  

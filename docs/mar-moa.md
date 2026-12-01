@@ -141,7 +141,7 @@
  
  <i>n.</i> (Environment)
 
->  <i>King Shag Leucocarbo carunculatus<i> (GMELIN, 1789) ... OTHER NAMES: <i>Carunculated shag, Marlborough Sounds shag, rough-faced shag, Cook Strait cormorant</i>. ... The only shag with pink feet in the Cook Strait and Marlborough Sounds area. Prominent caruncles at base of bill. <i>(1985,Reader's Digest Book of NZ Birds,118</i>)
+>  <i>King Shag Leucocarbo carunculatus</i> (GMELIN, 1789) ... OTHER NAMES: <i>Carunculated shag, Marlborough Sounds shag, rough-faced shag, Cook Strait cormorant</i>. ... The only shag with pink feet in the Cook Strait and Marlborough Sounds area. Prominent caruncles at base of bill. <i>(1985,Reader's Digest Book of NZ Birds,118</i>)
 
 ### Marlburian
  
@@ -1294,7 +1294,7 @@
 
 ### matakiore
  
- <i>n.</i> <i>Pogonornis cincta<i>, hihi
+ <i>n.</i> <i>Pogonornis cincta</i>, hihi
 
 >  <i>Pogonornis cincta</i>. - Hihi, Matakiore, Stitchbird. North Island. <i>(1886,TrNZI,18/112</i>) [NOTES: (Martin)]
 
@@ -3484,7 +3484,7 @@
 
 >  <b>SLATTER</b> Drive a man mental it would - On the dog-dosing strip at Kuripuni I fell in love with you - <i>(1968,Pagan Game, The,162</i>)
 
->  <i>mental <i> <i>(1981,Auckland Secondary Teachers College</i>)
+>  <i>mental </i> <i>(1981,Auckland Secondary Teachers College</i>)
 
 >  <b>VIRTUE</b> Poor Mrs Nation is mental. That means she isn't well in the head and needs looking after. <i>(1987,Redemption of Elsdon Bird, The,29,1988 ed.</i>)
 
@@ -5149,7 +5149,7 @@
 
 ### milk tree
  
- <i>n.</i> also called milkwood, turepo a native forest tree with milky sap. <i>Paratrophis microphylla<i> (formerly <i>P. heterophylla</i> (Laing and Blackwell)), and <i>Epicarpus microphyllus </i>(Morris)
+ <i>n.</i> also called milkwood, turepo a native forest tree with milky sap. <i>Paratrophis microphylla</i> (formerly <i>P. heterophylla</i> (Laing and Blackwell)), and <i>Epicarpus microphyllus </i>(Morris)
 
 >  The "milk trees" (Streblus) of New Zealand belong to the same family (Moraceae) as the fig tree and its many relatives. <i>(Nov 5, 2005,Dominion Post,Indulgence 23</i>)
 

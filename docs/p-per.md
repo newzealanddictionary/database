@@ -12403,7 +12403,7 @@
  
  <i>n.</i>
 
->  <b>COCKAYNE</b> <i>Astelia sp. Astelia Solandri <i>perching lily <i>(1910,NZ Plants & Their Story</i>) [NOTES: (And)]
+>  <b>COCKAYNE</b> <i>Astelia sp. Astelia Solandri </i>perching lily <i>(1910,NZ Plants & Their Story</i>) [NOTES: (And)]
 
 >  <i>(1908,AJHR,C-14</i>) [NOTES: (And) Cockayne Report on a Botanical Survey of Waipoua Kauri Forest]
 

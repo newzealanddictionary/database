@@ -2650,7 +2650,7 @@
 
 >  <b>FALLA et al.</b> TOMTIT <i>Petroica macrocephala Other names</i>: Miromiro (North Island), Ngirungiru (South Island), Wheedler, Butcher-bird (Taranaki). <i>(1966,Birds of New Zealand,200</i>)
 
->  257.<i> b. Petroica macrocephala macrocephala<i> (Gmelin, 1789) <i>Yellow-breasted Tit (Ngiru-ngiru)</i> ... South Island. <i>(1970,Annotated Checklist of Birds of NZ,68,1980 ed.</i>)
+>  257.<i> b. Petroica macrocephala macrocephala</i> (Gmelin, 1789) <i>Yellow-breasted Tit (Ngiru-ngiru)</i> ... South Island. <i>(1970,Annotated Checklist of Birds of NZ,68,1980 ed.</i>)
 
 >  <i>Tit Petroica macrocephala</i> (GMELIN, 1789) ... <i>Pied Tit P.m.</i> toitoi (LESSON, 1828). <i>Yellow-breasted Tit P.m. macrocephala</i> (GMELIN, 1789). <i>Chatham Island Tit P.m. chathamensis </i> FLEMING, 1950. <i>Black Tit P.m.dannefaerdi </i> ROTHSCHILD, 1894). <i>Auckland Island Tit P.m. marrineri </i>(MATHEWS & IREDALE, 1913). ... OTHER NAMES: <i>Ngiru-ngiru, piropiro, South Island tit, Maui-potiki, North Island tit or tomtit, white-breasted tit or tomtit, Snares tit, Snares Island robin. </i> <i>(1985,Reader's Digest Book of NZ Birds,284</i>)
 

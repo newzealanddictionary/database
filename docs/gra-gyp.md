@@ -917,7 +917,7 @@
  
  <i>n.</i> <i>Stringops habroptilus</i> kakapo [(whalers' and sealers' obs)]
 
->  Milford [139] Haven is a wild romantic looking place - ... the woods are abundantly supplied with game, as woodhens, green birds, emus &c - these birds are of large size, ... and as they cannot fly, they are easily overtaken with dogs. <i>Ibid.,<i> c1826-1827 list of Maori words in c1835 Boultbee Journal (1986) 109 green-bird - ko'kabboo [kakapo] <i>(1826,Boultbee Journal</i>) [NOTES: 1826 Boultbee Journal in 1979 Begg 138]
+>  Milford [139] Haven is a wild romantic looking place - ... the woods are abundantly supplied with game, as woodhens, green birds, emus &c - these birds are of large size, ... and as they cannot fly, they are easily overtaken with dogs. <i>Ibid.,</i> c1826-1827 list of Maori words in c1835 Boultbee Journal (1986) 109 green-bird - ko'kabboo [kakapo] <i>(1826,Boultbee Journal</i>) [NOTES: 1826 Boultbee Journal in 1979 Begg 138]
 
 >  There are [in West Southland] green parroquets, large hawks, and several kinds of wild ducks, besides Emus, green birds & woodhens, which are birds of an excellent flavour. <i>Ibid.</i> 282 (|= macron precedes) green-bird, ko|abboo [kakapo] <i>(1828,Boultbee Journal</i>) [NOTES: 1828 Boultbee Journal in 1979 Begg 222]
 

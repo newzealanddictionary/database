@@ -3062,7 +3062,7 @@
 
 >  <b>NATUSCH</b> <i>Rallus philippensis assimilis</i>, New Zealand banded rail, is the only species of this genus left in the country. It frequents swampy places throughout, and is not easily seen. <i>(1967,Animals of NZ, The,268</i>)
 
->  131.a. <i>Rallus philippensis assimilis<i> Gray, 1843 <i>Banded rail (Moho-pereru)</i> <i>(1970,Annotated Checklist of Birds of NZ,41,1980 ed.</i>)
+>  131.a. <i>Rallus philippensis assimilis</i> Gray, 1843 <i>Banded rail (Moho-pereru)</i> <i>(1970,Annotated Checklist of Birds of NZ,41,1980 ed.</i>)
 
 >  <b>WILLIAMS</b> <i>Katatai n. Rallus philippensis assimilis, banded rail. </i> <i>(1971,Dictionary of the Maori Language,103</i>)
 

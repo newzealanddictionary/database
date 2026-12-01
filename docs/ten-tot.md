@@ -1078,9 +1078,9 @@
  
 <b>2</b> <i>n.</i> <i>Sonchus grandifolius</i>
 
->  <b>COCKAYNE</b> <i>Sonchus grandifolius <i> <i>(1910,NZ Plants & Their Story</i>) [NOTES: (And)]
+>  <b>COCKAYNE</b> <i>Sonchus grandifolius </i> <i>(1910,NZ Plants & Their Story</i>) [NOTES: (And)]
 
->  <i>Sonchus grandifolius <i> <i>(1919,NZ Plants & Their Story</i>) [NOTES: (And)]
+>  <i>Sonchus grandifolius </i> <i>(1919,NZ Plants & Their Story</i>) [NOTES: (And)]
 
 
 

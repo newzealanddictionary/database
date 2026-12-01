@@ -12953,7 +12953,7 @@ See: sheila
  
 <i>noun</i>.
 
->  <i>pea, shamrock<i> [s] <i>Parochetus communis</i> Buch.-Ham. <i>(1969,Standard Common Names for Weeds,57</i>)
+>  <i>pea, shamrock</i> [s] <i>Parochetus communis</i> Buch.-Ham. <i>(1969,Standard Common Names for Weeds,57</i>)
 
 ### shandradan
 
@@ -13636,7 +13636,7 @@ See: cf. stranger
 
 >  <b>MORELAND</b> PORBEAGLE SHARK [<i>Lamna nasus</i>] ... Other names are mackerel shark and porpoise shark. <i>(1967,Marine Fishes,10</i>)
 
->  <b>WILSON</b> MACKEREL SHARK Another name for the Porbeagle Shark, given because of its great liking for devouring the fish. Sometimes used also for Mako shark. <i>Ibid.,<i> 219  PORBEAGLE SHARK <i>Lamna nasus</i>: A swife-swimming shark similar in appearance to the mako, but not rated highly by game fishermen as it lacks the mako's superb fighting qualities. Also known as Beaumaris-shark and Mackerel-shark. Prominent in New Zealand, particularly in Cook Strait. <i>(1981,Fisherman's Bible,163</i>)
+>  <b>WILSON</b> MACKEREL SHARK Another name for the Porbeagle Shark, given because of its great liking for devouring the fish. Sometimes used also for Mako shark. <i>Ibid.,</i> 219  PORBEAGLE SHARK <i>Lamna nasus</i>: A swife-swimming shark similar in appearance to the mako, but not rated highly by game fishermen as it lacks the mako's superb fighting qualities. Also known as Beaumaris-shark and Mackerel-shark. Prominent in New Zealand, particularly in Cook Strait. <i>(1981,Fisherman's Bible,163</i>)
 
 >  <b>AYLING</b> <i>MAKO SHARK Isurus oxyrinchus</i> (Blue pointer, mackerel shark, bonito shark) <i>(1982,Collins Guide,51,1984</i>)
 
@@ -19787,7 +19787,7 @@ See: shingly plain, shingly top; shingle flat
 
 >  <b>LAING & BLACKWELL</b>  <i>(1906,Plants of NZ,70. 298</i>) [NOTES: (And)]
 
->  <b>LAING & BLACKWELL</b> <i>Griselinia lucida (The Shining Broadleaf).<i> ... From 3 ft.-30 ft in height, often epiphytic. Leaves 4 in.-8 in. long, very thick, shining. ... Native name Puka. A name given to any broad-leaved tree. <i>(1940,Plants of NZ,316</i>)
+>  <b>LAING & BLACKWELL</b> <i>Griselinia lucida (The Shining Broadleaf).</i> ... From 3 ft.-30 ft in height, often epiphytic. Leaves 4 in.-8 in. long, very thick, shining. ... Native name Puka. A name given to any broad-leaved tree. <i>(1940,Plants of NZ,316</i>)
 
 >  Broadleaf, shining .. .. puka, .. .. <i>Griselinia lucida</i> <i>(1966,Encyclopaedia of New Zealand, An,3/705</i>)
 

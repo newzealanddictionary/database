@@ -3671,7 +3671,7 @@ noun.
 ### white broom
   
 noun.  
-> <i>broom, white </i>  [s] <i>Cytisus multiflorus </i>  Sweet <i>Ibid.</i> 85 <i>white broom [s] <i>Cytisus multiflorus Sweet *(1969,Standard Common Names for Weeds,8)*
+> <i>broom, white </i>  [s] <i>Cytisus multiflorus </i>  Sweet <i>Ibid.</i> 85 <i>white broom [s] </i>Cytisus multiflorus Sweet *(1969,Standard Common Names for Weeds,8)*
 
 ### white burn
   
@@ -5809,7 +5809,7 @@ See: Spaniard, bloody Spaniard, giant Spaniard; cf. wild Irishman
 > <i> Spaniard, wild [=] blue Spaniard giant Spaniard Spaniard taramea </i> [s] ... 87 <i>wild Spaniard [=] Spaniard </i> [s] *(1969,Standard Common Names for Weeds,72)*  
 > **DENNIS** One of the most striking of alpine plants is the spikey [sic] spaniard, of which the fiercest in this range is the wild spaniard (<i> Aciphylla colensoi</i>) (speargrass). *(1981,Paparoas Guide,165)*  
 > The gradual replacement of the spaniard (<i> Aciphylla colensoi </i>, Hook. f.) by self-sown pasturage-plants is most remarkable. ... The common spear-grass (<i> A. squarrosa </i>, Forst.) is often displaced in the same way. *(1895,TrNZI,28/19)*  
-> <i> Span&#769;.iard </i> (sp&abreve.n&#769;.y&etilde.rd),<i> n. [Add.] 2. (Bot.) </i> The spear grass of New Zealand <i>(Aciphylla Colensoi).<i> *(1898,Merriam-Webster Third International,2031)*  
+> <i> Span&#769;.iard </i> (sp&abreve.n&#769;.y&etilde.rd),<i> n. [Add.] 2. (Bot.) </i> The spear grass of New Zealand <i>(Aciphylla Colensoi).</i> *(1898,Merriam-Webster Third International,2031)*  
 > <i> Aciphylla squarrosa </i> wild spaniard *(Jan 1856,Edinburgh New Philosophical Journal,(NS) Jan 1856)* [NOTES: Tancred Notes on the Natural History of ... Canterbury (And)]  
 > **LINDSAY** The larger species [of <i> Aciphylla </i>] are familiar to the settlers as `Spear-grass', or `Bayonette-grass', `Wild' or `Bloody-Spaniard', [bloody =?] in allusion to their very rigid, strong, poniard-like, sharp-pointed leaves ... Hence a `Spear-grass Scrub' on the hill ranges is frequently most formidable ... to men and horses, though it forms one of the favourite hunting grounds of the Wild Pig. In the Matukituki Valley, `Bayonette-grass' forms an undergrowth in a dense scrub of prickly thorn ... <i> Aciphylla squarrosa </i> wild spaniard *(1868,Contributions to NZ Botany,49)*  
 > The light fawn-coloured moth noticed by Mr Bathgate only where spear-grass abounded, I have no doubt is identical with that found on these plains, and which I have myself bred from the larva taken out of the heart of "Wild Spaniard" (aciphylla squarrosa) on which it was feeding. *(Oct 31, 1871,Star, The,3)*  

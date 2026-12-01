@@ -1107,7 +1107,7 @@
 
 
  
-<b>4</b> <i>n.</i> <i>Lotella rhacinus<i>, =rock-cod.
+<b>4</b> <i>n.</i> <i>Lotella rhacinus</i>, =rock-cod.
 
 >  <b>PHiLLiPPS</b> <i>Lotella rhacinus</i>(Forster). ROCK-COD or SOUTHERN HAKE <i>(1927,Bibliography of NZ Fishes,23,1971 ed.</i>)
 
@@ -1124,7 +1124,7 @@
 
 
  
-<b>4</b> <i>n.</i> <i>Macruronus novaezealandiae<i>, hoki.
+<b>4</b> <i>n.</i> <i>Macruronus novaezealandiae</i>, hoki.
 
 >  [species name] hoki .. [scientific name] <i>Macruronus novaezealandiae</i> .. [other name(s)] blue hake, blue grenadier, whiptail hake <i>(Jul 23, 1986,Codes for Species in NZ Waters</i>)
 

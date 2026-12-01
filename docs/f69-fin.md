@@ -1591,7 +1591,7 @@
 
 >  RHIPIDURA FLABELLIFERA, Gml. Piwakawaka. Fan-tail. The pied Flycatcher seems to prefer proximity to water in selecting its nesting- place ... <i>(1870,TrNZI,2/63</i>) [NOTES: (Potts Birds)]
 
->  <b>WILLIAMS</b> <i>Piiwakawaka<i>, n. <i>rhipidura flabellifera</i>, or<i> fantail</i>; a bird. <i>(1871,Dictionary of the Maori Language,117,3rd ed.</i>)
+>  <b>WILLIAMS</b> <i>Piiwakawaka</i>, n. <i>rhipidura flabellifera</i>, or<i> fantail</i>; a bird. <i>(1871,Dictionary of the Maori Language,117,3rd ed.</i>)
 
 >  <b>BATHGATE</b> ... a fantail <i>(1874,Colonial Experiences,232</i>)
 

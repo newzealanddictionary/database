@@ -16,8 +16,27 @@ h5 {
     color: #343131;
 }
 
-a:visited {
-    color: #B2A67F;
+/* Gold visited links only in page content */
+.rst-content a:visited {
+  color: #B2A67F;
+}
+
+/* Keep sidebar navigation colours stable */
+.wy-menu-vertical a,
+.wy-menu-vertical a:visited {
+  color: #d9d9d9;
+}
+
+/* Active/current navigation item */
+.wy-menu-vertical li.current > a,
+.wy-menu-vertical li.current > a:visited {
+  color: #343131;
+}
+
+/* NZDC title remains gold */
+.wy-side-nav-search > a,
+.wy-side-nav-search > a:visited {
+  color: #B2A67F !important;
 }
 
 .wy-nav-top {
@@ -50,19 +69,254 @@ body {
     background: #edf0f2;
 }
 
-code, .rst-content tt {
-    white-space: nowrap;
-    max-width: 100%;
-    background: #ededeb;
-    border: solid 1px #e1e4e5;
-    font-size: 75%;
-    padding: 0 5px;
-    font-family: Consolas,"Andale Mono WT","Andale Mono","Lucida Console","Lucida Sans Typewriter","DejaVu Sans Mono","Bitstream Vera Sans Mono","Liberation Mono","Nimbus Mono L",Monaco,"Courier New",Courier,monospace;
-    color: #333;
-    overflow-x: auto;
-}
+
 
 a {
     color: #0280A1;
     text-decoration: none;
 }
+
+/* Keep the NZDC search area visible while sidebar navigation scrolls */
+.wy-side-scroll {
+  overflow-y: auto;
+}
+
+/* Sidebar header/search panel */
+.wy-side-nav-search {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #343131;
+}
+
+/* Prevent dictionary navigation from drawing over the search panel */
+.wy-menu-vertical {
+  position: relative;
+  z-index: 1;
+}
+
+.wy-side-nav-search {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #343131;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.wy-side-nav-search > a.icon-home::before,
+.wy-breadcrumbs .icon-home::before {
+  content: "\f02d";
+}
+
+/*/* =========================================================
+   NZDC fixed sidebar header + independently scrolling menu
+   ========================================================= */
+
+/* Entire left sidebar stays fixed */
+.wy-nav-side {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  overflow: hidden !important;
+}
+
+/* NZDC title + search box remain fixed at the top */
+.wy-side-nav-search {
+  position: relative !important;
+  top: auto !important;
+  z-index: 1000;
+  background-color: #0d5f3c !important;
+  border-bottom: 1px solid #444;
+}
+
+/* Only the dictionary navigation scrolls */
+.wy-menu-vertical {
+  height: calc(100vh - 158px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-bottom: 2rem;
+}
+
+footer {
+  display: none !important;
+}
+
+/* /* =========================================================
+   NZDC: disable accidental inline-code presentation
+   Historical quotations use backticks as quotation marks.
+   ========================================================= */
+
+.rst-content code:not(pre code),
+.rst-content tt,
+.rst-content p code,
+.rst-content blockquote code,
+.rst-content li code {
+  font-family: inherit !important;
+  font-size: 100% !important;
+  font-weight: inherit !important;
+  font-style: inherit !important;
+
+  color: inherit !important;
+  background-color: transparent !important;
+  background: transparent !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  white-space: normal !important;
+  overflow: visible !important;
+}
+
+/* Override syntax colouring nested inside accidental inline code */
+.rst-content code:not(pre code) *,
+.rst-content tt * {
+  color: inherit !important;
+  background: transparent !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+}
+
+/* =========================================================
+   NZDC main content width
+   Wider on modern desktop, responsive on smaller screens
+   ========================================================= */
+
+.wy-nav-content {
+  max-width: 1180px !important;
+  width: auto;
+}
+
+/* Keep comfortable page margins */
+.wy-nav-content-wrap {
+  background: #edf0f2;
+}
+
+/* Tablet / smaller desktop */
+@media screen and (max-width: 1200px) {
+  .wy-nav-content {
+    max-width: none !important;
+    width: auto;
+  }
+}
+
+/* =========================================================
+   NZDC MOBILE LAYOUT
+   ========================================================= */
+
+@media screen and (max-width: 768px) {
+
+  /* Fixed top navigation */
+  .wy-nav-top {
+    position: fixed !important;
+
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+
+    width: 100% !important;
+
+    z-index: 9999 !important;
+
+    background: #115737 !important;
+
+    border-bottom:
+      1px solid rgba(0, 0, 0, 0.20);
+
+    box-shadow:
+      0 2px 5px rgba(0, 0, 0, 0.14);
+  }
+
+  /* Space for fixed toolbar */
+  .wy-nav-content-wrap {
+    padding-top: 58px !important;
+    scroll-padding-top: 90px;
+  }
+
+  /* Navigation drawer above toolbar */
+  .wy-nav-side {
+    z-index: 10000;
+  }
+
+  /* Offset fragment/headword navigation */
+  html,
+  body {
+    scroll-padding-top: 90px;
+  }
+
+  .rst-content h1,
+  .rst-content h2,
+  .rst-content h3,
+  .rst-content h4,
+  .rst-content h5,
+  .rst-content h6 {
+    scroll-margin-top: 90px;
+  }
+}
+
+  }
+}
+
+
+@media screen and (max-width: 768px) {
+
+  .wy-nav-top {
+    position: sticky !important;
+    top: 0;
+    z-index: 2000;
+
+    background: #115737 !important;
+
+    border-bottom: 1px solid
+      rgba(0, 0, 0, 0.2);
+
+    box-shadow:
+      0 2px 5px
+      rgba(0, 0, 0, 0.12);
+  }
+}
+
+/* =========================================================
+   NZDC dictionary navigation context
+   ========================================================= */
+
+/* Stable colours for selected navigation */
+.wy-menu-vertical li.current > a,
+.wy-menu-vertical li.current > a:visited {
+  color: #343131 !important;
+}
+
+/* Only the active alphabetical subdivision is sticky */
+.wy-menu-vertical li.nzdc-active-range > a,
+.wy-menu-vertical li.nzdc-active-range > a:visited {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 40;
+
+  background: #c9c9c9 !important;
+  color: #343131 !important;
+
+  font-weight: 700;
+
+  border-top: 1px solid #b5b5b5;
+  border-bottom: 1px solid #b5b5b5;
+}
+
+.wy-menu-vertical li.nzdc-active-range > a:hover,
+.wy-menu-vertical li.nzdc-active-range > a:focus {
+  background: #bdbdbd !important;
+  color: #115737 !important;
+}
+
+@media screen and (max-width: 768px) {
+
+  /* One scrolling surface on touch devices */
+  .wy-menu-vertical .nzdc-headword-nav {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}
+

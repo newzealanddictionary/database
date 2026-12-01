@@ -5004,7 +5004,7 @@
  
  <i>n.</i> a grove of neinei
 
->  <b>DAWSON</b> Indeed, mountain groves of <i>Dracophyllum traversii<i> are sometimes known locally as `pineapple forests' [from similarity of leaves]. <i>(1988,Forest Vines to Snow Tussocks,165</i>)
+>  <b>DAWSON</b> Indeed, mountain groves of <i>Dracophyllum traversii</i> are sometimes known locally as `pineapple forests' [from similarity of leaves]. <i>(1988,Forest Vines to Snow Tussocks,165</i>)
 
 ### pineapple guava
  

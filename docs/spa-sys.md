@@ -535,19 +535,19 @@ See: cf. spauling hammer
 
 >  <b>NICHOLAS</b> I observed in one of the canoes a very singular fish, which the natives call <i>cokiddie</i>, or the spear-fish. It was about the size of a perch, and shaped very like it, except the head, which was rather [23] oblong, like that of a pig; its skin was quite rough, and behind its head nature had armed it with a sharp bone, about two inches long, which it could extrude and draw in at pleasure. It was from this bone that the natives gave it the name of cokiddie, which signifies <i>spear</i> in their language, and therefore appropriate enough. <i>(1817,New Zealand (various authors/titles),2/22</i>)
 
->  <b>WILLIAMS</b> <i>Paea,<i> (ii) n <i>. Xiphius gladius,swordfish.</i>] <i>(1917,Dictionary of the Maori Language,286</i>)
+>  <b>WILLIAMS</b> <i>Paea,</i> (ii) n <i>. Xiphius gladius,swordfish.</i>] <i>(1917,Dictionary of the Maori Language,286</i>)
 
->  <b>PHILLIPPS</b> <i>Xiphias gladius <i> Linnaeus. SPEAR-FISH, BROADBILL; PAEA. <i>(1927,Bibliography of NZ Fishes,46,1971</i>)
+>  <b>PHILLIPPS</b> <i>Xiphias gladius </i> Linnaeus. SPEAR-FISH, BROADBILL; PAEA. <i>(1927,Bibliography of NZ Fishes,46,1971</i>)
 
->  <i>Makaira mitsukurii <i> (Jordan and Snyder), Spear fish. <i>(1927,TrNZI,59/143</i>) [NOTES: (Griffin)]
+>  <i>Makaira mitsukurii </i> (Jordan and Snyder), Spear fish. <i>(1927,TrNZI,59/143</i>) [NOTES: (Griffin)]
 
->  <i>Makaira mitsukurii:<i> Striped marlin, swordfish, or spear-fish. <i>(1936,Handbook for New Zealand, The,72</i>)
+>  <i>Makaira mitsukurii:</i> Striped marlin, swordfish, or spear-fish. <i>(1936,Handbook for New Zealand, The,72</i>)
 
->  <i>Makaira mazara <i>: Black marlin, swordfish, or spear-fish. <i>(1936,Handbook for New Zealand, The,72</i>)
+>  <i>Makaira mazara </i>: Black marlin, swordfish, or spear-fish. <i>(1936,Handbook for New Zealand, The,72</i>)
 
->  <b>PHILLIPPS</b> SPEAR-FISH OR BROAD-BILL <i>Xiphias estara <i> Phillipps The first record of this sword-fish in our waters was made by Dr. (afterwards Sir James) Hector. This was in 1874, when his attention was drawn to a snout of the species in Auckland Museum. <i>(1940,Fishes NZ,75</i>)
+>  <b>PHILLIPPS</b> SPEAR-FISH OR BROAD-BILL <i>Xiphias estara </i> Phillipps The first record of this sword-fish in our waters was made by Dr. (afterwards Sir James) Hector. This was in 1874, when his attention was drawn to a snout of the species in Auckland Museum. <i>(1940,Fishes NZ,75</i>)
 
->  <b>WILLIAMS</b> <i>Paea, ... Xiphius gladius, broadbill, spearfish. <i> <i>(1957,Dictionary of the Maori Language,245</i>)
+>  <b>WILLIAMS</b> <i>Paea, ... Xiphius gladius, broadbill, spearfish. </i> <i>(1957,Dictionary of the Maori Language,245</i>)
 
 >  [index to common names 283-293] spearfish 2115-7 <i>(1987,Fishes: A Bibliography</i>)
 
@@ -2480,7 +2480,7 @@ See: native spinach, New Zealand spinach
  
 <i>noun</i>. <i>Tetragonia trigyna</i>, kokihi
 
-[NOTES: [nf W3] <i>Tetragonia trigyna.</i>  -->1868 (Andersen) -->1888 NZ Country Journal (Canterbury A & P Ass.), [<i>Tetragonia trigyna<i>] Vol I 1877-XXII 1898 (And)]
+[NOTES: [nf W3] <i>Tetragonia trigyna.</i>  -->1868 (Andersen) -->1888 NZ Country Journal (Canterbury A & P Ass.), [<i>Tetragonia trigyna</i>] Vol I 1877-XXII 1898 (And)]
 
 >  <b>RICHARDS</b> <i>TETRAGONIA ... trygina</i>  ... Beach Spinach. KOKIHI. <i>(1952,Chatham Islands,27</i>)
 
@@ -11557,7 +11557,7 @@ See: stirrer
  
 <i>verb</i>. to pry
 
->  <i>stickybeak n.<i> prying inquistive person;. <i>v.int.</i> to pry be inquisitive. <i>(1966,NZ Contemp. Dict. Suppl. (Whitcombe's),625</i>)
+>  <i>stickybeak n.</i> prying inquistive person;. <i>v.int.</i> to pry be inquisitive. <i>(1966,NZ Contemp. Dict. Suppl. (Whitcombe's),625</i>)
 
 >  <i>sticky-beak n.</i> prying inquistive person; <i>v.i.</i> pry, be inquisitive. <i>(1968,NZ Contemp. Dict. Suppl. (Collins),18</i>)
 

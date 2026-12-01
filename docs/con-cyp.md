@@ -6777,7 +6777,7 @@
 
 >  Fore part, people employ'd getting a spar out of the Creek for a windlass, and one for the sheer legs. At 11 A.M. took the Sheers down, and brought two legs ashore to put the cross-piece on... <i>(Oct 2, 1839,Piraki Log,99,1911 ed.</i>) [NOTES: 1839 Oct [?check Aug] [?saltwater ?freshwater]]
 
->  <b>SARAH MATHEW</b> We had ... an impassable creek and ravine still between us and the height we were so anxious to gain. <i>(1840,Journal,58</i>) [NOTES: [She also uses <i>creek<i> for `saltwater creek']]
+>  <b>SARAH MATHEW</b> We had ... an impassable creek and ravine still between us and the height we were so anxious to gain. <i>(1840,Journal,58</i>) [NOTES: [She also uses <i>creek</i> for `saltwater creek']]
 
 
 
@@ -6867,7 +6867,7 @@
 
 >  <b>POLACK</b> We arrived near sunset on the borders of a creek that gently wound its way through the surrounding woods and fertile valleys. This rivulet, which flowed into the Kaihu river, meandered ... having the appearance of mixing its pellucid waters with another stream. <i>Ibid.</i> 1/129 The young females are generally very cleanly in their habits; in summer, often bathing during the day, in the sea or fresh-water creeks. <i>(1838,New Zealand  (Polack),1/112</i>)
 
->  <b>SARAH MATHEW</b> We had ... an impassable creek and ravine still between us and the height we were so anxious to gain. <i>(1840,Journal,58</i>) [NOTES: [She also uses <i>creek<i> for `saltwater creek']]
+>  <b>SARAH MATHEW</b> We had ... an impassable creek and ravine still between us and the height we were so anxious to gain. <i>(1840,Journal,58</i>) [NOTES: [She also uses <i>creek</i> for `saltwater creek']]
 
 >  <b>F. MATHEW</b> Small creeks are flowing between them [sc. sand ridges], and on their banks the land is a light, good soil. <i>(1840,Report,1/14</i>)
 
@@ -7107,9 +7107,9 @@
 
 >  So with the New Zealand birds: the Mocker, the Tui, the warbler, the Tomtit, the Robin, the Brown Creeper, the Canary, the White-eye ...are all known to feed the Cuckoo bantlings ... <i>(1904,TrNZI,36/116</i>)
 
->  <b>WILLIAMS</b> <i>Toitoi ... 6. Finschia novae-zealandiae, brown creeper<i>; a bird. = <i>pipipi. </i> <i>(1917,Dictionary of the Maori Language,506</i>)
+>  <b>WILLIAMS</b> <i>Toitoi ... 6. Finschia novae-zealandiae, brown creeper</i>; a bird. = <i>pipipi. </i> <i>(1917,Dictionary of the Maori Language,506</i>)
 
->  <i>Finschia novaeseelandiae<i> Gm. Brown Creeper. Of this species no startling diminution has been recorded. Fulton (1908) mentioned three localities in which it was fairly plentiful. <i>(1923,NZ Journal of Science & Technology,6/93</i>) [NOTES: Myers Endemic Birds]
+>  <i>Finschia novaeseelandiae</i> Gm. Brown Creeper. Of this species no startling diminution has been recorded. Fulton (1908) mentioned three localities in which it was fairly plentiful. <i>(1923,NZ Journal of Science & Technology,6/93</i>) [NOTES: Myers Endemic Birds]
 
 >  <b>GUTHRIE-SMITH</b> A few Brown Creepers (<i>Finschia novae seelandiae</i>) were also seen, a few Robin (<i>Miro australis</i>), no Crow, no Thrush. <i>(1936,NZ Naturalist,55</i>)
 
@@ -8408,7 +8408,7 @@
 
 >  <b>SMYTH</b> You're a bit crook about the eyes. <i>(1929,Girl from Mason Creek, The,52</i>)
 
->  <i>Crook<i>: Same as <i>cronk</i>, [`ill, not at all well'] but less so, perhaps. Often <i>a bit crook.</i> Both these words are slang. Here, they are applied to men, dogs and horses. (C.) <i>(Oct 7, 1933,Press, The,15</i>) [NOTES: (Acland Gloss.)]
+>  <i>Crook</i>: Same as <i>cronk</i>, [`ill, not at all well'] but less so, perhaps. Often <i>a bit crook.</i> Both these words are slang. Here, they are applied to men, dogs and horses. (C.) <i>(Oct 7, 1933,Press, The,15</i>) [NOTES: (Acland Gloss.)]
 
 >  <b>BENNETT</b> A man who is <i>crook</i> is ill. <i>(1943,English as it is spoken in NZ,90</i>)
 

@@ -1262,7 +1262,7 @@
 
 >  <i>~ n.</i> Maori system of tattooing [Maori]. <i>(1966,NZ Contemp. Dict. Suppl. (Collins),620</i>)
 
->  <i> moko ... n. <i>Maori system of tattooing [Maori]. <i>(1968,NZ Contemp. Dict. Suppl. (Collins),13</i>)
+>  <i> moko ... n. </i>Maori system of tattooing [Maori]. <i>(1968,NZ Contemp. Dict. Suppl. (Collins),13</i>)
 
 >  <i>(1968,Landfall,12/252</i>)
 

@@ -400,32 +400,32 @@
  
  <i>n.</i>
 
->  <b>C-12:</b> UNCINIA, MOUNTAIN UNCINIA <i>Uncinia compacta <i> <i>(1909,AJHR</i>) [NOTES: Report on a Botanical Survey of Stewart Island]
+>  <b>C-12:</b> UNCINIA, MOUNTAIN UNCINIA <i>Uncinia compacta </i> <i>(1909,AJHR</i>) [NOTES: Report on a Botanical Survey of Stewart Island]
 
 
 
  
  <i>n.</i>
 
->  <b>COCKAYNE</b> UNCINIA, NARROW-LEAVED UNCINIA <i>Uncinia caespitosa <i> <i>(1909,AJHR</i>) [NOTES: Report on a Botanical Survey of Stewart Island]
+>  <b>COCKAYNE</b> UNCINIA, NARROW-LEAVED UNCINIA <i>Uncinia caespitosa </i> <i>(1909,AJHR</i>) [NOTES: Report on a Botanical Survey of Stewart Island]
 
 
 
  
  <i>n.</i>
 
->  <b>COCKAYNE</b> UNCINIA, RED UNCINIA <i>Uncinia rubra <i> <i>(1908,AJHR</i>) [NOTES: Report on a Botanical Survey of t he Tongariro National Park]
+>  <b>COCKAYNE</b> UNCINIA, RED UNCINIA <i>Uncinia rubra </i> <i>(1908,AJHR</i>) [NOTES: Report on a Botanical Survey of t he Tongariro National Park]
 
->  UNCINIA, SLENDER UNCINIA <i>Uncinia filiformis <i> <i>(1908,AJHR</i>) [NOTES: Report on a Botanical Survey of t he Tongariro National Park]
+>  UNCINIA, SLENDER UNCINIA <i>Uncinia filiformis </i> <i>(1908,AJHR</i>) [NOTES: Report on a Botanical Survey of t he Tongariro National Park]
 
->  <b>COCKAYNE</b> UNCINIA, SLENDER UNCINIA <i>Uncinia filiformis <i> <i>(1908,AJHR</i>) [NOTES: Report on a Botanical Survey of the Tongariro National Park]
+>  <b>COCKAYNE</b> UNCINIA, SLENDER UNCINIA <i>Uncinia filiformis </i> <i>(1908,AJHR</i>) [NOTES: Report on a Botanical Survey of the Tongariro National Park]
 
 
 
  
  <i>n.</i>
 
->  <b>COCKAYNE</b> UNCINIA, STEWART ISLAND UNCINIA<i> Uncinia pedicellata <i> <i>(1909,AJHR,c-12 :</i>) [NOTES: Report on a Botanical Survey of Stewart Island (]
+>  <b>COCKAYNE</b> UNCINIA, STEWART ISLAND UNCINIA<i> Uncinia pedicellata </i> <i>(1909,AJHR,c-12 :</i>) [NOTES: Report on a Botanical Survey of Stewart Island (]
 
 >  <b>COCKAYNE</b> UNCINIA, STIFF UNCINIA <i>Uncinia rigida </i> <i>(1909,AJHR,C-12 :</i>) [NOTES: Report on a Botanical Survey of Stewart Island (]
 
@@ -441,7 +441,7 @@
  
 <b>2</b> <i>n.</i>
 
->  <b>COCKAYNE</b> UNCINIA, LEAFY UNCINIA <i>uncinia riparia <i> <i>(1908,AJHR</i>) [NOTES: Botanical Survey Tongariro National Park (And)]
+>  <b>COCKAYNE</b> UNCINIA, LEAFY UNCINIA <i>uncinia riparia </i> <i>(1908,AJHR</i>) [NOTES: Botanical Survey Tongariro National Park (And)]
 
 ### Uncle Mo
  

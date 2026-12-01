@@ -170,7 +170,7 @@ noun. a sharemilker who shares profits but does not always own cows, machinery o
 noun. [Environment]  
 See: oystercatcher  
 > ... the shrill call of variable oyster-catcher flying across this little ishtmus at midnight. *(May 2002,Forest & Bird,26)*  
-> 143. <i>Haematopus unicolor<i> Forster, 1844 <i>Variable Oystercatcher </i> *(1970,Annotated Checklist of Birds of NZ,44,1980)*  
+> 143. <i>Haematopus unicolor</i> Forster, 1844 <i>Variable Oystercatcher </i> *(1970,Annotated Checklist of Birds of NZ,44,1980)*  
 > **LOCKLEY** There is also the plain, all-black torea (known as the `variable oystercatcher') locally [Hauraki Gulf] called `mussel-picker,' a solitary bird which haunts the rocky shore where mussels grow. *(1980,House Above the Sea,180)*  
 > <i>Variable Oystercatcher Haematopus unicolor</i> FORSTER, 1844 ... OTHER NAMES: <i>Torea-pango, redbill. </i> *(1985,Reader's Digest Book of NZ Birds,175)*
 

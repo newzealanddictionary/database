@@ -3635,7 +3635,7 @@
 
 >  <b>McLEAN</b> My own thoughts is that it is a very `kapai' one. <i>(1849,Papers,Vii-28</i>)
 
->  <b>WOODHOUSE</b> When a forward young [Maori] woman approached very near,/ And she dropped a remark that she meant me to hear,/ <i>it<i> was <i>`Tisho!'</i> its meaning is, `Steady! Go slow!'/ But i don't its was orthography happen to know ,/ i replied she was <i>`Kapai'</i> (excessively good),/ <i>(1950,Farm & Station Verse,16</i>) [NOTES: 1889 Williams Colonial Couplets 12 New Chum's Letter Home in 1950 Woodhouse Farm and Station Verse 16]
+>  <b>WOODHOUSE</b> When a forward young [Maori] woman approached very near,/ And she dropped a remark that she meant me to hear,/ <i>it</i> was <i>`Tisho!'</i> its meaning is, `Steady! Go slow!'/ But i don't its was orthography happen to know ,/ i replied she was <i>`Kapai'</i> (excessively good),/ <i>(1950,Farm & Station Verse,16</i>) [NOTES: 1889 Williams Colonial Couplets 12 New Chum's Letter Home in 1950 Woodhouse Farm and Station Verse 16]
 
 >  (Leading Article) [Morris] The Maori word which passed most familiarly into the speech of Europeans was `kapai,' `this is good.' <i>(Feb 14, 1896,NZ Herald</i>)
 

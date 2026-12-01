@@ -9869,7 +9869,7 @@
  
  <i>n.</i>
 
->  <b>HOOKER</b> Tutupapa, <i>Col[enso]. Coriaria thymifolia. <i> <i>(1867,Handbook NZ Flora (List of Names),768</i>)
+>  <b>HOOKER</b> Tutupapa, <i>Col[enso]. Coriaria thymifolia. </i> <i>(1867,Handbook NZ Flora (List of Names),768</i>)
 
 >  ...the fruit of the Tutu-papa (<i>Coriaria thymifolia</i>)... <i>(1869,TrNZI,1/III/31</i>) [NOTES: (Colenso Botany North Isd)]
 

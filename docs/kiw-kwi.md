@@ -6390,7 +6390,7 @@
 
 ### kupu
  
- <i>n.</i> ? error for <i>puku<i>
+ <i>n.</i> ? error for <i>puku</i>
 
 >  <b>FORSTER</b> A Comparative Table of the Various Languages in the isles of the South-Sea ... [English] <i>The Belly</i> ... [New-Zeeland] K-opoo [o1-grave] <i>(1778,Observations Made During a Voyage,284</i>)
 

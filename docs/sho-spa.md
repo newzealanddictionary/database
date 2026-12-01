@@ -6375,7 +6375,7 @@ See: bin
 
 >  <b>HUTTON</b> 85.  SCOMBRESOX FORSTERI. C. and V. Skipper. <i>(1872,Fishes,53</i>)
 
->  <b>SHERRIN</b> GAR FISH (<i>Hemiramphus intermedius </i>). ... [34] This name is applied both to the skipper (<i>Scombresox Forsteri<i>) and to the ihi or half-beak, which are allied fishes representing those of the same names in the British seas. The representatives of the former genus, however, though common in England, appear to be rare in these seas, while the half-beak, which is of rare occurrence in the British seas, is common all round New Zealand, and is the ordinary gar-fish that is so highly appreciated, especially in Auckland and Dunedin. <i>Ibid.</i>305 <i>Scombresox Forsteri </i> C. and V. Skipper <i>(1886,Handbook Fishes of NZ,33</i>)
+>  <b>SHERRIN</b> GAR FISH (<i>Hemiramphus intermedius </i>). ... [34] This name is applied both to the skipper (<i>Scombresox Forsteri</i>) and to the ihi or half-beak, which are allied fishes representing those of the same names in the British seas. The representatives of the former genus, however, though common in England, appear to be rare in these seas, while the half-beak, which is of rare occurrence in the British seas, is common all round New Zealand, and is the ordinary gar-fish that is so highly appreciated, especially in Auckland and Dunedin. <i>Ibid.</i>305 <i>Scombresox Forsteri </i> C. and V. Skipper <i>(1886,Handbook Fishes of NZ,33</i>)
 
 >  SCOMBRESOX FORSTERI Cuvier and Valenciennes. <i>Skipper </i>. A highly esteemed edible fish, known as `deep-sea piper' at Bay of Islands. Secured midwinter. ... Distribution: Examples have been secured as far south as Hokitika. <i>(Jun 1921,NZ Journal of Science & Technology,4/120</i>)
 
@@ -18762,7 +18762,7 @@ See: kingfish
 
 >  <b>NATUSCH</b> Family STERCORARIIDAE (<i> skuas </i>). The southern skua breeds in the subantarctic island and northwards to the Snares, Stewart Island and the Chathams. <i>(1967,Animals of NZ, The,265</i>)
 
->  <i> 189.a. Stercorarius skua lonnbergi </i> (Mathews, 1912) <i>Southern [Great] Skua (Hakoakoa) <i> Circumpolar on subantarctic islands; breeding Macquarie, Campbell, Auckland ... and Chatham Islands. <i>(1970,Annotated Checklist of Birds of NZ,52,1980</i>)
+>  <i> 189.a. Stercorarius skua lonnbergi </i> (Mathews, 1912) <i>Southern [Great] Skua (Hakoakoa) </i> Circumpolar on subantarctic islands; breeding Macquarie, Campbell, Auckland ... and Chatham Islands. <i>(1970,Annotated Checklist of Birds of NZ,52,1980</i>)
 
 >  <i> Southern Great Skua Stercorarius skua lonnbergi </i> (MATHEWS, 1912) ... OTHER NAMES: <i>Hakoakoa, southern skua, brown skua, subantarctic skua</i>. <i>(1985,Reader's Digest Book of NZ Birds,218</i>)
 

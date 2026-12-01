@@ -1,26 +1,22 @@
 {
-  "total_findings": 614,
-  "affected_entries": 260,
+  "total_findings": 468,
+  "affected_entries": 218,
   "safe_fix_candidates": 1,
   "by_severity": {
-    "HIGH": 339,
-    "MEDIUM": 275
+    "HIGH": 190,
+    "MEDIUM": 278
   },
   "by_category": {
-    "orphan-closing-html-tag": 268,
+    "orphan-closing-html-tag": 271,
     "sentence-like-heading": 6,
     "suspicious-long-heading": 2,
-    "unclosed-html-tag": 338
+    "unclosed-html-tag": 189
   },
-  "files_with_findings": 53,
+  "files_with_findings": 51,
   "top_files": [
     [
       "spa-sys.md",
-      112
-    ],
-    [
-      "c-chi.md",
-      32
+      94
     ],
     [
       "w-wen.md",
@@ -28,50 +24,30 @@
     ],
     [
       "wen-wil.md",
-      30
-    ],
-    [
-      "con-cyp.md",
-      25
-    ],
-    [
-      "sa-sho.md",
-      24
+      26
     ],
     [
       "sho-spa.md",
-      24
+      20
     ],
     [
       "tot-tyr.md",
-      22
+      20
     ],
     [
-      "bla-bri.md",
-      21
-    ],
-    [
-      "u-und.md",
+      "sa-sho.md",
       18
     ],
     [
+      "con-cyp.md",
+      15
+    ],
+    [
       "k-kea.md",
-      17
-    ],
-    [
-      "pop-pyo.md",
-      17
-    ],
-    [
-      "kiw-kwi.md",
-      14
+      15
     ],
     [
       "l-lay.md",
-      14
-    ],
-    [
-      "ra-red.md",
       14
     ],
     [
@@ -79,20 +55,44 @@
       14
     ],
     [
+      "bla-bri.md",
+      13
+    ],
+    [
       "wil-wz.md",
       13
+    ],
+    [
+      "kiw-kwi.md",
+      12
     ],
     [
       "m-mar.md",
       12
     ],
     [
-      "mar-moa.md",
-      12
+      "c-chi.md",
+      10
+    ],
+    [
+      "ra-red.md",
+      10
     ],
     [
       "mob-mys.md",
-      11
+      9
+    ],
+    [
+      "pop-pyo.md",
+      9
+    ],
+    [
+      "dig-dou.md",
+      7
+    ],
+    [
+      "p-per.md",
+      7
     ]
   ]
 }

@@ -2357,7 +2357,7 @@
 
 >  <b>MASTERS</b> When he died he was buried in the little Maori Cemetery on Taylor's Hill, where Tu Taylor, and other Maori Rangatiras are also interned; which was certainly something of an honour for a pakeha. <i>(1959,Tales of the Mails,83</i>)
 
->  <b>SINCLAIR</b> Within each tribe the population was further divided into slaves, who were mostly prisoners of war, tutua or commoners, and the numerous class of chiefs, rangatira. At the head of the tribe there was a paramount chief, the ariki. <i>Ibid..<i> 302 [Maori glossary] rangatira Chief <i>(1959,History of New Zealand,20</i>)
+>  <b>SINCLAIR</b> Within each tribe the population was further divided into slaves, who were mostly prisoners of war, tutua or commoners, and the numerous class of chiefs, rangatira. At the head of the tribe there was a paramount chief, the ariki. <i>Ibid..</i> 302 [Maori glossary] rangatira Chief <i>(1959,History of New Zealand,20</i>)
 
 >  <b>FRANCES</b> He was a rangatira and, above a chief, he was a tohunga pouwhiro, high priest and teacher ... <i>(1964,Johnny Rapana,2</i>)
 
@@ -4281,7 +4281,7 @@
 
 >  Rauhuia. Linum monogynum, Forst. <i>(1869,TrNZI,1/III/40</i>) [NOTES: (Buchanan Botany Otago)]
 
->  <b>FEATON</b> LINUM MONOGYNUM (Forst.) ... The `RAUHUIA' or `KAHO'.- This interesting little plant is common, especially on rocky coasts, throughout both Islands ... <i>Ibid.<i> 178 Rauhuia [Maori name] .. Flax [Settlers' name] .. Linum monogynum .. Herb <i>(1889,Art Album NZ Flora,68</i>)
+>  <b>FEATON</b> LINUM MONOGYNUM (Forst.) ... The `RAUHUIA' or `KAHO'.- This interesting little plant is common, especially on rocky coasts, throughout both Islands ... <i>Ibid.</i> 178 Rauhuia [Maori name] .. Flax [Settlers' name] .. Linum monogynum .. Herb <i>(1889,Art Album NZ Flora,68</i>)
 
 >  <b>LAING & BLACKWELL</b> <i> Linum monogynum (The True New Zealand Flax)</i> ... Native name Rauhuia. This is the true New Zealand flax; the plant which is usually so called being a lily. <i>(1907,Plants of NZ,218,1940 p. 229 ed.</i>)
 

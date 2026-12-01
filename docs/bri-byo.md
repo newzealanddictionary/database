@@ -2626,7 +2626,7 @@
 
 >  <b>BOSWELL</b> `You haven't got Buckley's chance.' (Buckley's chance was a colloquialism for an impossible hazard.) <i>(1960,Ernie and the Rest of Us,140</i>)
 
->  <b>SYDER & HODGETTS</b> No possibility. .`You've got Buckley's chance of doing that - it's an impossible task.' `You'll have your own and Buckley's chance of doing this.' (i.e. no chance) <i>Ibid.<i>1118 The odds against you are far too heavy. .;`Carrying heavy loads and setting out on that track at this time of the year, they got their own and Buckley's chance of getting as much as half way. They'll never be able to do it.' <i>(1974,Australian & NZ English [TS],465</i>)
+>  <b>SYDER & HODGETTS</b> No possibility. .`You've got Buckley's chance of doing that - it's an impossible task.' `You'll have your own and Buckley's chance of doing this.' (i.e. no chance) <i>Ibid.</i>1118 The odds against you are far too heavy. .;`Carrying heavy loads and setting out on that track at this time of the year, they got their own and Buckley's chance of getting as much as half way. They'll never be able to do it.' <i>(1974,Australian & NZ English [TS],465</i>)
 
 >  <b>LEE</b> I added a little more for good measure. `Borrower's Buckley's. Borrower's Buckley's.' I amplified that and made it read, `Borrower has Buckley's chance. Lender has a bad attack of memory.' <i>(1965,Rhetoric at the Red Dawn,95</i>)
 

@@ -1804,7 +1804,7 @@
 
 >  [species name] red snapper .. [scientific name] <i>Centroberyx affinis </i>.. [other name(s)] golden snapper, nannygai, redfish <i>(Jul 23, 1986,Codes for Species in NZ Waters</i>)
 
->  <b>PAUL</b> <i>Red snapper Trachichthodes affinis <i> Alternatively the golden snapper, and redfish or nannygai in southern Australia. <i>(1986,NZ Fishes: An Identification Guide,72</i>)
+>  <b>PAUL</b> <i>Red snapper Trachichthodes affinis </i> Alternatively the golden snapper, and redfish or nannygai in southern Australia. <i>(1986,NZ Fishes: An Identification Guide,72</i>)
 
 >  <b>PAUL et al.</b> [index to common names 283-293] snapper, golden 1014-20 <i>(1987,Fishes: A Bibliography</i>)
 
@@ -7244,7 +7244,7 @@
 
 
  
-<b>2</b> <i>n.</i> <i>Dracophyllum<i> spp, esp. neinei
+<b>2</b> <i>n.</i> <i>Dracophyllum</i> spp, esp. neinei
 
 >  (|= macron precedes) oak, e|nak [inaka or grass tree] <i>(1826,Boultbee Journal</i>) [NOTES: 1826-28 Boultbee Vocabulary in 1979 Begg 283]
 

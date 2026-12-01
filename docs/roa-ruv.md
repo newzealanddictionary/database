@@ -2597,7 +2597,7 @@
 
 >  <b>COCKAYNE</b> [Angelica rosaefolia] And) (2nd ed.) <i>(1919,NZ Plants</i>)
 
->  <b>BROOKER et al.</b> <i>Angelica rosaefolia</i> Hook. Common name: <i>Rose-leaved anise<i> Maori names: <i>Koheriki, kohepiro</i> ... This coastal herb is found in the northern part of New Zealand. <i>(1981,NZ Mail,25</i>)
+>  <b>BROOKER et al.</b> <i>Angelica rosaefolia</i> Hook. Common name: <i>Rose-leaved anise</i> Maori names: <i>Koheriki, kohepiro</i> ... This coastal herb is found in the northern part of New Zealand. <i>(1981,NZ Mail,25</i>)
 
 ### rose-leaved lawyer
  

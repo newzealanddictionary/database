@@ -7798,7 +7798,7 @@
 
 >  <b>CHEESEMAN</b> <i>M[eryta] Sinclairii, Seem. Puka. </i> <i>(1906,Manual NZ Flora,232</i>)
 
->  <b>COCKAYNE</b> Very interesting, too, must be the Three Kings where Mr. T.F. Cheeseman found abundance of that magnificent tree, supposed to be almost extinct, the puka (<i>Meryta Sinclairii<i>). <i>(1910,NZ Plants,83</i>)
+>  <b>COCKAYNE</b> Very interesting, too, must be the Three Kings where Mr. T.F. Cheeseman found abundance of that magnificent tree, supposed to be almost extinct, the puka (<i>Meryta Sinclairii</i>). <i>(1910,NZ Plants,83</i>)
 
 >  Another notable thing about these off-shore islands the Chickens ... is the fact that they are the original habitat of that gigantic broadleaf the puka, ... meryta sinclairii ... <i>(Sep 11, 1922,Quick March,15</i>)
 
@@ -7808,11 +7808,11 @@
 
 >  <i>puka</i>, an ornamental tree (Meryta Sinclairii), paddle-leaf. <i>(Jun 1946,Journal of the Polynesian Society,55/157</i>) [NOTES: J.C.Andersen]
 
->  <b>MARTIN</b> 6. Puka (<i>Meryta sinclairii<i>) outlying islands [north NI] only. <i>(1929,Flora NZ,162,1961 ed.</i>)
+>  <b>MARTIN</b> 6. Puka (<i>Meryta sinclairii</i>) outlying islands [north NI] only. <i>(1929,Flora NZ,162,1961 ed.</i>)
 
 >  <i>(1951,Post-Primary School Bulletin,v/12/276</i>) [NOTES: [check quot]]
 
->  <b>BROOKER et al.</b> <i>Meryta sinclairii<i>(Hook.f.) Seem. Maori name: <i>Puka</i> ... This handsome tree grows on small islands off the coast ... It has been planted widely as an ornamental. <i>(1981,NZ Medicinal Plants,37</i>)
+>  <b>BROOKER et al.</b> <i>Meryta sinclairii</i>(Hook.f.) Seem. Maori name: <i>Puka</i> ... This handsome tree grows on small islands off the coast ... It has been planted widely as an ornamental. <i>(1981,NZ Medicinal Plants,37</i>)
 
 
 
@@ -9366,7 +9366,7 @@
 
 >  <b>FULLER</b> ... a dried bracket fungus - <i>Polyporus hasularis</i>, called punk by the European settlers and bushmen, was collected and prized for its slow-burning properties. <i>(1978,Maori Food and Cookery,15</i>)
 
->  <b>PHILLIPPS</b> Little has been recorded of the bracket fungus <i>[Polyporus] </i>and its importance in the generation of fire. ... Dr G.B. Cone has spoken to an old Pakeha bushman who has used it in the Thames district where it was known as `punk' to the early settlers, who learned of its use from the Maoris. Punk burns very slowly and persistently. It can be put out only when smothered. ... Punk has now been recognised as the dried flesh of the <i>Polyporus hosularus<i> which may be found in many parts of the North Island. <i>(1966,Maori Life and Custom,61</i>)
+>  <b>PHILLIPPS</b> Little has been recorded of the bracket fungus <i>[Polyporus] </i>and its importance in the generation of fire. ... Dr G.B. Cone has spoken to an old Pakeha bushman who has used it in the Thames district where it was known as `punk' to the early settlers, who learned of its use from the Maoris. Punk burns very slowly and persistently. It can be put out only when smothered. ... Punk has now been recognised as the dried flesh of the <i>Polyporus hosularus</i> which may be found in many parts of the North Island. <i>(1966,Maori Life and Custom,61</i>)
 
 ### punnet
  
