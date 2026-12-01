@@ -442,11 +442,11 @@
 
 >  <b>GRAHAM</b> Black Shark<i> Scymnorhinus phillippsi </i>Whitley ... Black Shark <i>Euprotomicrus bispinatus</i> (Quoy and Gaimard) <i>(1956,NZ Fishes: An Identification Guide,39</i>) [NOTES: 1955 Whitley Namelist in 1956 Graham NZ Fishes 398]
 
->  <b>AYLING</b> <i>BLACK SHARK (Seal shark) <i>Dalatias licha</i> <i>(1984,Collins Guide,68,1984 ed.</i>)
+>  <b>AYLING</b> BLACK SHARK (Seal shark) <i>Dalatias licha</i> <i>(1984,Collins Guide,68,1984 ed.</i>)
 
 >  [species name] seal shark .. [scientific name] <i>Dalatias licha</i> .. [other name(s)] black shark <i>(Jul 23, 1986,Codes for Species in NZ Waters</i>)
 
->  Duncan Cameron the Coxswain of one of the Government boats, reports, that when returning from the visit to the Sugar Loaves on Tuesday last, and when close into the shore opposite Ward's bay, a black shark very nearly thirty feet long, seized his steer oar and nearly wrested it from his hands ... <i>(Dec 24, 1864,Taranaki Herald,3</i>)</i>
+>  Duncan Cameron the Coxswain of one of the Government boats, reports, that when returning from the visit to the Sugar Loaves on Tuesday last, and when close into the shore opposite Ward's bay, a black shark very nearly thirty feet long, seized his steer oar and nearly wrested it from his hands ... <i>(Dec 24, 1864,Taranaki Herald,3)</i>
 
 ### black singlet
  
@@ -5316,7 +5316,7 @@
 
 >  <b>TREGEAR</b> The chief cutting tool was a knife ... It was made of wood and had inserted ... the teeth of the Blue-shark (<i> Tuatini </i>: Carcharias brachyurus). <i>(1904,Maori Race, The,313</i>)
 
->  <b>HAMILTON</b> ...the teeth used all round the coast as ornaments for necklaces were from the blue shark (<i> Carcharias brachyurus <i>) <i>(1908,Fishing and Sea-Foods,30</i>)
+>  <b>HAMILTON</b> ...the teeth used all round the coast as ornaments for necklaces were from the blue shark (<i> Carcharias brachyurus </i>) <i>(1908,Fishing and Sea-Foods,30</i>)
 
 >  <b>WILLIAMS</b> <i> Matawha, ... Carcharias brachyurus, blue shark.<i> <i>Ibid.</i> 525 <i> Tuatini, Carcharius brachyurus, blue shark. </i> <i>Ibid.</i> 207 <i> Mango pounamu,(blue shark), ...</i> <i>(1917,Dictionary of the Maori Language,223</i>)
 
@@ -5324,7 +5324,7 @@
 
 >  <b>SHERRIN</b> <i>Carcharias brachyurus </i>... Blue shark. <i>Ibid.</i> 116 BLUE SHARK (<i> Carcharias brachyurus </i>). <i>(1886,Handbook Fishes of NZ,115</i>)
 
->  Blue shark, <i> Prionace glauca </i>. <i>Ibid.</i> 262This fish is the true blue shark of the Atlantic. [caption] Blue shark, <i> Prionace glauca.<i> <i>(1924,NZ Journal of Science & Technology,6/262 Fig. 5</i>) [NOTES: (Phillipps)]
+>  Blue shark, <i> Prionace glauca </i>. <i>Ibid.</i> 262This fish is the true blue shark of the Atlantic. [caption] Blue shark, <i> Prionace glauca.</i> <i>(1924,NZ Journal of Science & Technology,6/262 Fig. 5</i>) [NOTES: (Phillipps)]
 
 >  <b>PHILLIPPS</b> <i> Prionace glaucum </i> (Linnaeus). BLUE SHARK <i>(1927,Bibliography of NZ Fishes,7,1971 ed.</i>)
 
@@ -5332,7 +5332,7 @@
 
 >  Blue shark from Lyall Bay, <i> Prionace mackiei. </i> <i>(1935,NZ Journal of Science & Technology,16/238</i>)
 
->  <b>GRAHAM</b> Blue Shark <i> Prionace mackiei <i> Phillipps <i>(1955,NZ Fishes: An Identification Guide,397</i>) [NOTES: 1955 Whitley Namelist in 1956 Graham NZ Fishes 397]
+>  <b>GRAHAM</b> Blue Shark <i> Prionace mackiei </i> Phillipps <i>(1955,NZ Fishes: An Identification Guide,397</i>) [NOTES: 1955 Whitley Namelist in 1956 Graham NZ Fishes 397]
 
 >  Albacore tuna weighing up to 20 kg provide most of the catch, while blue sharks - which are killed, finned and kicked back over the side - are also common. <i>(May 15, 2004,Dominion Post,C4</i>)
 
@@ -12402,7 +12402,7 @@
 
 >  <b>DAVIN</b> `Glad to see you're alive. You're looking fit.' `A box of birds, a box of birds.' <i>(1947,For the Rest of Our Lives,194</i>)
 
->  <b>PARTRIDGE</b> <i>Box of birds, a<i> Fighting-fit: NZ troops': 1939-45. J.H. Fullarton, <i>Troop Target,</i> 1943. Singing with health and happiness. <i>(1949,Dictionary of Slang Addenda,998</i>)
+>  <b>PARTRIDGE</b> <i>Box of birds, a</i> Fighting-fit: NZ troops': 1939-45. J.H. Fullarton, <i>Troop Target,</i> 1943. Singing with health and happiness. <i>(1949,Dictionary of Slang Addenda,998</i>)
 
 >  Hans was the clever one, who already knew all the expressions of New Zealand slang. `I'm a box of boids', he would say, or `O'ill say', whenever he could. <i>(Dec 1950,Here & Now,19</i>)
 
