@@ -543,7 +543,7 @@ noun. ?Usu. pl.: nits, ?hoppers.
 noun.  
 > Kendrick Smithyman jigger or alternatively joker, the top section of a (kauri) gumspear. The `spear' was a metal rod sharpened at the tip ... topped by a wooden handle of a spade or shovel, *(Jun 7, 1988,Personal Communication)*
 
-### the handpiece and section of (part of) shaft being hafted to the blade. The length of the spears varied from (say) 1 metre to something up to 3 or 4 metres, for sounding/probing for swamp gum. ...
+> the handpiece and section of (part of) shaft being hafted to the blade. The length of the spears varied from (say) 1 metre to something up to 3 or 4 metres, for sounding/probing for swamp gum. ...
   
 noun.  
 [NOTES: rail]  
@@ -729,7 +729,7 @@ See: also Johnny Woodser
 > Jimmy Woodser, Johnny Woodser. Slang. A drink by yourself. It is a common expression up-country in New Zealand, but may be also common in England for all I know. (C.) *(Oct 28, 1933,Press, The,17)* [NOTES: Acland Glossary]  
 > Jimmy Woodser.-A correspondent tells me that James Woods was a shearer on the Darling *(Jan 20, 1934,Press, The,15)*
 
-### River, New South Wales, in the 'eighties. He spent the off-season in Bourke. He was fond of a glass of beer but was never known to shout. He always drank on his own, so that when the shearers saw anyone go to the bar by himself they always said he was having a  J.W. Hence the saying.
+> River, New South Wales, in the 'eighties. He spent the off-season in Bourke. He was fond of a glass of beer but was never known to shout. He always drank on his own, so that when the shearers saw anyone go to the bar by himself they always said he was having a  J.W. Hence the saying.
   
 noun.  
 [NOTES: also Jimmy Woodsing below]  

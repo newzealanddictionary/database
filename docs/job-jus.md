@@ -391,7 +391,7 @@ noun. Zeus japonicus , =kuparu.
 > **WILLIAMS** <i> Kuparu </i>, n. <i> zeus faber; John Dory </i>; a fish. *(1892,Dictionary of the NZ Language,79)*  
 > **MORRIS** John Dory, John Dorey ... a fish. This name is applied in New South Wales and Tasmania *(1898,Austral English,223)*
 
-### to <i> Cyttus (Zeus) australis </i>, Richards., family <i> Cyttidae </i>,  which is nearly the same as <i> Zeus faber </i>, the `John Dory' of Europe. Others call <i> C. australis </i> the <i> Bastard Dory </i> (q.v.), and it is also called the <i> Boar-fish </i> (q.v.) and <i> Dollar-fish </i> (q.v.).
+> to <i> Cyttus (Zeus) australis </i>, Richards., family <i> Cyttidae </i>,  which is nearly the same as <i> Zeus faber </i>, the `John Dory' of Europe. Others call <i> C. australis </i> the <i> Bastard Dory </i> (q.v.), and it is also called the <i> Boar-fish </i> (q.v.) and <i> Dollar-fish </i> (q.v.).
   
 noun. a closely related and possibly identical  fish that is sometimes considered a separate species ( Z. capensis ) and is widely distributed in southern seas, being taken often in some quantity off southern Africa, Australia, and New Zealand  
 > **DOOGUE & MORELAND** JOHN DORY ... <i> Other names: Zeus japonicus </i>; St. Peter's fish; kuparu (Maori). *(1966,Sea Anglers' Guide,213)*  
@@ -574,13 +574,13 @@ noun. Californian poppy
 noun.  
 > From `Walker's': Does anyone know the real origin of the name `Johnston's Jolly,' applied to a certain artillery position on the right of Anzac Front. I have heard two suggestions: (1) That *(Sep 2, 1918,Quick March,11)*
 
-### `Jolly' is an English word, meaning to `deceive' and `take down,' and that the position concealed guns which made havoc of the Turks. (2) That `Jolly' is a corruption of an Indian word - a case similar to `Blighty.'  Anyway, who was Johnston? The only facts which seem to be agreed on are that the place was never `Johnston's,' and certainly never `jolly.'
+> 'Jolly' is an English word, meaning to 'deceive' and `take down,' and that the position concealed guns which made havoc of the Turks. (2) That 'Jolly' is a corruption of an Indian word - a case similar to 'Blighty.'  Anyway, who was Johnston? The only facts which seem to be agreed on are that the place was never 'Johnston's,' and certainly never 'jolly.'
   
 phrase. to hongi  
 > **BAYLY** He Joined noses with every one of us. *(1773,Journal of  'Adventure')* [NOTES: 1773 W.Bayly 'Journal of `Adventure' in McNab [?] 2/209]  
 > **McNAB** [Tookee then] introduced [the chief] to me, and after the ceremony of etrouge (joining noses) he *(1908,Historical Records,1/172)*
 
-### took off his ha-a how ... and put it on my shoulders. In return, I made him a present of an ha-a-how made of green baize decorated with broad arrows.
+> took off his ha-a how ... and put it on my shoulders. In return, I made him a present of an ha-a-how made of green baize decorated with broad arrows.
   
 noun. Any place, building, organisation (esp. phs, a cheap eating-house, hash-house or brothel).  
 [NOTES: (derogatory slang)]  
@@ -618,7 +618,7 @@ noun. meaning particular to a type of fishing operation that existed between the
 See: New Zealandisation  
 > **JOHNSON** 267 The basic principle was that joint ventures should fish stocks not already being taken by New Zealand fishermen, and not likely to be fished by them in the near future. The fishing of these stocks should require catching capacity and know-how beyond what was available in New Zealand.<i>Ibid.</i> *(2004,Hooked)*
 
-### 268 The 72-metre <i>Banshu Maru</i> No. 8 began fishing offshore waters in 1979 for a joint venture between Watties and the Japanese fishing company Taiyo, and operations like this provided some fish for local processing and built up New Zealand's offshore fish catch.
+> 268 The 72-metre <i>Banshu Maru</i> No. 8 began fishing offshore waters in 1979 for a joint venture between Watties and the Japanese fishing company Taiyo, and operations like this provided some fish for local processing and built up New Zealand's offshore fish catch.
   
 noun.  
 > Climbing ferns are much less dominant in New Zealand bush than in tropical rainforest, but mokimoki (<i>Microsorum scandens</i>), <i>Rumohra adiantiformis</i> and thread fern (<i>Blechnum filiforme</i>) are common throughout, while jointed fern (<i>Arthropteris tenella</i>) and mangemange (<i>Lygopodium articulatum</i>) are characteristic of the warmer northern forest. *(2001,NZ Geographic,No. 49/76)*
@@ -641,7 +641,7 @@ noun.
 > **REED** After that chance discovery every spear was equipped, at a few inches from the point, with a coil of fine wire, known as `the joker', securely fixed. [to enable the spear to go into the ground easier, and traces of bodies touched to be brought to the surface for examination]. *(1948,Gumdigger, The,50)* [NOTES: [also in Reed Story of Kauri Gum - check]]  
 > **REED** The gum-spear, a slender, rapier-like instrument, fitted with an ordinary spade handle, varied in length from about three feet for use in shallow ground, to twenty-five or more for working deep *(1972,Gumdiggers, The,49)*
 
-### swamps. Some time after its introduction, the spear came to be fitted with what was called the `joker,' or `toggle'. This was a coil of fine wire, bound round the spear [50] a few inches from the point. It allowed the spear to be thrust into the ground with the minimum of resistance, there being no `drag' on the shaft. It is said that the forerunner of the `joker' was discovered by accident. A digger, pushing his spear into the ground, found that it had penetrated a boot-eyelet, and was surprised to find that, instead of forming an obstruction, the spear penetrated the ground more easily; the coil of fine wire was devised as an improvement. An experienced digger could detect at once, by the feel, and the resistance met by the spear, whether he had struck timber, a stone or gum.
+> swamps. Some time after its introduction, the spear came to be fitted with what was called the 'joker,' or 'toggle'. This was a coil of fine wire, bound round the spear [50] a few inches from the point. It allowed the spear to be thrust into the ground with the minimum of resistance, there being no 'drag' on the shaft. It is said that the forerunner of the `joker' was discovered by accident. A digger, pushing his spear into the ground, found that it had penetrated a boot-eyelet, and was surprised to find that, instead of forming an obstruction, the spear penetrated the ground more easily; the coil of fine wire was devised as an improvement. An experienced digger could detect at once, by the feel, and the resistance met by the spear, whether he had struck timber, a stone or gum.
   
 noun. person,  the usual NZ term for bloke, fellow, chap, cove, etc (usu. used by and about male humans, but occas. of animals, and occas. (? from ca 1970) of and by women), cp bloke, cove (cf sport 1897, a follower of sport).  
 See: also Kiwi joker, ordinary joker  
@@ -771,7 +771,7 @@ abbreviation. Journal of the Polynesian Society
 abbreviation. John Thomas (penis)  
 > **BEARDSLEY** Get up now, and she pulls the sheet from his loins, smiles at drooping J.T. and flicks him gently. *(1984,Blackball 08,126)*
 
-### <i>Ibid.</i> 244 J.T. John Thomas, euphemistic name for penis
+> <i>Ibid.</i> 244 J.T. John Thomas, euphemistic name for penis
   
 abbreviation. [initialism] John Tamihere  
 > Now JT is gone, odds are it'll be a righty, Damien O'Connor, who gets promoted. *(Nov 13, 2004,Listener (New Zealand Listener),23)*

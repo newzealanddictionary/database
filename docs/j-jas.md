@@ -98,7 +98,7 @@ noun.
 > These two well-fleshed brown trout, male (jack) on the right and female (hen) on the left, could not have been paying attention to the hazards of the Hutt River. OED sb'30; W3 4a (4) a young male fish) . *(Oct 7, 1963,Evening Post,14/1-3)*  
 > Look at your divorces, most of which are the result of the woman getting involved with *(Oct 17, 1972,NZ Truth,7/1)*
 
-### some other guy, or the jack gets sick of fishing in the same pond.
+> some other guy, or the jack gets sick of fishing in the same pond.
   
 noun.  
 > He re-fed the barrels and marched, jaunty with the big jack's long, black-tipped ears trailing behind him ... He felt the weight of the big jack as he walked. ... [193] Roy laid down the gun and the big jack hare, ... *(1977,NZ Short Stories,192)* [NOTES: Mincher (Lazy Sunday)]
@@ -333,7 +333,7 @@ noun. a fixing-up, a rark-up?
 noun. the game stagknife  
 > **SUTTON-SMITH** Stagknife (K-31), a universal game of nineteenth-century childhood, was important because it was played with the most treasured play object of all boys, the pocket knife. Although known in nearly all parts of New Zealand by the name of Stagknife, the game was also known as Bites, *(1972,Folkgames of Children,171)*
 
-### Jackknife, Stabknife, Knifey, Momley Peg, and Throwing the Knife. ... There were generally two players ... who each sought to deflect the point of the pocket knife from certain parts of the body by a flick of the hand in such a way that the blade would stick firmly into the ground. ... Every movement had to be done three times. [172] Typical movements were: (1) Place the open pocket knife (loose) [name of movement] [sic] on the closed knuckles of the right hand, point the knife towards the thumb, then with a quick upward flick of the hand to the left, deflect the point of the knife into the ground.
+> Jackknife, Stabknife, Knifey, Momley Peg, and Throwing the Knife. ... There were generally two players ... who each sought to deflect the point of the pocket knife from certain parts of the body by a flick of the hand in such a way that the blade would stick firmly into the ground. ... Every movement had to be done three times. [172] Typical movements were: (1) Place the open pocket knife (loose) [name of movement] [sic] on the closed knuckles of the right hand, point the knife towards the thumb, then with a quick upward flick of the hand to the left, deflect the point of the knife into the ground.
   
 noun. a Turk(ish soldier), Turkish soldiers collectively  
 [NOTES: WWI (from Johnny Turk)(cf. Jacky)]  
@@ -814,7 +814,7 @@ noun. a South African
 [NOTES: Letter from Corrie Rademeyer]  
 > I am intrigued by the word "japie", sometimes "jaapie" which is often used in New Zealand for South Africans. I have asked South African expatriates about the word and their theory was that it stemmed from a characteristic pronunciation of "yeah", a word they often use. Some believe it is an ironic pun on "yuppie". *(Mar 25, 1999,Letter,00)*
 
-### In Afrikaans, the name Japie is a diminutive or affectionate form of Jaap or Jacobus.. In everyday use, a japie is a dolt or simpleton. It is often used together with the word "plaas" as in "plaasjapie", which means a yokel or country bumpkin... If the word is South African in origin, "jaapie" would be the wrong spelling. The "a" as in japie is a long vowel.
+> In Afrikaans, the name Japie is a diminutive or affectionate form of Jaap or Jacobus.. In everyday use, a japie is a dolt or simpleton. It is often used together with the word "plaas" as in "plaasjapie", which means a yokel or country bumpkin... If the word is South African in origin, "jaapie" would be the wrong spelling. The "a" as in japie is a long vowel.
   
 abbreviation. [acronym] Just Another Pacific Island State  
 > ...National leader, Don Brash, may have spawned another acronym with his unflattering description of New Zealand in the <i>Australian Financial Review</i>. Running down Kiwi workers, the economy and Government policy, the former banker said he feared New Zealand was turning into "just another Pacific Island state". We just hope japis doesn't stick. *(Aug 20, 2004,Dominion Post,B4)*
@@ -825,7 +825,7 @@ noun. premium snapper exported whole and chilled to Japan, or of a grade accepta
 [NOTES: from the polystyrene bin used to pack premium snapper for export to Japan]  
 > **JOHNSON** Two grades of snapper were now listed: premium (generally known as 'Jap-pack') and ordinary.<i>Ibid.</i> *(2004,Hooked,242)*
 
-### 305-6 By the time the fish was iced down it could be 10 or even 12 hours. By that time much of it was bruised and scaled, and as a result downgraded from Jap-pack to local snapper when it arrived at the factory.
+> 305-6 By the time the fish was iced down it could be 10 or even 12 hours. By that time much of it was bruised and scaled, and as a result downgraded from Jap-pack to local snapper when it arrived at the factory.
   
 adjective. (of a car) Japanese  
 > Late model $20,000 "Japper" cars still cruise the two-horse town. *(Jun 29, 1998,Dominion,13)*  

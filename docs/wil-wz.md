@@ -5246,7 +5246,7 @@ See: also wrybill
 > **NATUSCH** The wrybilled plover (<i>Anarhynchus frontalis</i>) winters in the North Island and breeds along the great shingle flats of the Canterbury rivers. It has a curiously skewed beak, and is in fact the only bird in the world known to have this odd feature. *(1967,Animals of NZ, The,262)*  
 > <i>wry bill, wry-billed plover n.</i> rare N.Z. bird with bill turned to the right. *(1968,NZ Contemp. Dict. Suppl. (Collins),22)*  
 > **LOCKLEY** The fourth [endemic wader] is a charming little wader about the size of a starling, grey and white, with a very unusual bill - twenty-five millimetres long and always<i> twisted to the right</i> - hence its name, wry-billed plover. *(1980,House Above the Sea,181)*  
-> <i>Wrybill Anarhynchus frontalis </i>QUOY & GAIMARD, 1830 ... No bird in the world has a beak like the wrybill. The last third of its long bill turns to the bird's right at an angle of 15 to 22 degrees. ... OTHER NAMES: <i>Ngutu-parore, wrybilled plover. *(1985,Reader's Digest Book of NZ Birds,188)*  
+> <i>Wrybill Anarhynchus frontalis </i>QUOY & GAIMARD, 1830 ... No bird in the world has a beak like the wrybill. The last third of its long bill turns to the bird's right at an angle of 15 to 22 degrees. ... OTHER NAMES: <i>Ngutu-parore, wrybilled plover. *(1985,Reader's Digest Book of NZ Birds,188)*</i>  
 > The least conspicuous of our river-bed nesters is the wry-billed plover. *(Nov 16, 1938,Auckland Weekly News,60)*
 
 ### WSCC

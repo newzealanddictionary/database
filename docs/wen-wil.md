@@ -3971,7 +3971,7 @@ See: also maple
 > **HECTOR** <i>Carpodetus serratus</i>, Forst. Tawiri, White Mapau, White-birch (of Auckland). --A small tree, 10-30 feet high, trunk unusually slender. *(1883,Handbook of New Zealand,132)*  
 > <i>Carpodetus serratus</i> white mapau *(1889,Forest Flora)* [NOTES: (And)]  
 > ... in the neighbourhood of Dunedin: - ... White mapau - <i>Pittosporum eugenioides</i>; Black Mapau - <i>Pittosporum tenuifolium</i>; ... *(1891,NZ Journal of Science,1/71)*  
-> Tawiri-kohu-kohu, or white-mapau (<i>Carpodetus serratus</i) *(1892,NZ Official Handbook,150)*
+> Tawiri-kohu-kohu, or white-mapau (<i>Carpodetus serratus</i) *(1892,NZ Official Handbook,150)*</i>
 
 ### white maple
   
