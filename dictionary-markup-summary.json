@@ -1,102 +1,98 @@
 {
-  "total_findings": 22229,
-  "affected_entries": 9005,
-  "safe_fix_candidates": 27,
+  "total_findings": 640,
+  "affected_entries": 275,
+  "safe_fix_candidates": 4,
   "by_severity": {
-    "HIGH": 354,
-    "MEDIUM": 288,
-    "LOW": 21587
+    "HIGH": 352,
+    "MEDIUM": 288
   },
   "by_category": {
-    "alphabetical-outlier-heading": 1057,
     "orphan-closing-html-tag": 268,
-    "prose-parsed-as-inline-code": 7124,
     "sentence-like-heading": 18,
     "suspicious-long-heading": 13,
-    "unclosed-html-tag": 343,
-    "unmatched-backtick-line": 13406
+    "unclosed-html-tag": 341
   },
-  "files_with_findings": 75,
+  "files_with_findings": 53,
   "top_files": [
     [
-      "sa-sho.md",
-      967
-    ],
-    [
-      "sho-spa.md",
-      943
-    ],
-    [
-      "b-bla.md",
-      862
-    ],
-    [
-      "bla-bri.md",
-      842
-    ],
-    [
       "spa-sys.md",
-      783
+      112
     ],
     [
-      "per-pop.md",
-      766
-    ],
-    [
-      "bri-byo.md",
-      685
-    ],
-    [
-      "con-cyp.md",
-      641
-    ],
-    [
-      "m-mar.md",
-      594
-    ],
-    [
-      "t-ten.md",
-      580
-    ],
-    [
-      "pop-pyo.md",
-      577
-    ],
-    [
-      "ten-tot.md",
-      540
-    ],
-    [
-      "p-per.md",
-      536
-    ],
-    [
-      "chi-con.md",
-      528
-    ],
-    [
-      "tot-tyr.md",
-      514
-    ],
-    [
-      "hom-hyp.md",
-      493
-    ],
-    [
-      "h-hea.md",
-      473
-    ],
-    [
-      "wen-wil.md",
-      438
+      "w-wen.md",
+      33
     ],
     [
       "c-chi.md",
-      434
+      32
     ],
     [
-      "go-gra.md",
-      425
+      "wen-wil.md",
+      31
+    ],
+    [
+      "con-cyp.md",
+      25
+    ],
+    [
+      "sa-sho.md",
+      24
+    ],
+    [
+      "sho-spa.md",
+      24
+    ],
+    [
+      "tot-tyr.md",
+      22
+    ],
+    [
+      "bla-bri.md",
+      21
+    ],
+    [
+      "u-und.md",
+      18
+    ],
+    [
+      "k-kea.md",
+      17
+    ],
+    [
+      "pop-pyo.md",
+      17
+    ],
+    [
+      "kiw-kwi.md",
+      14
+    ],
+    [
+      "l-lay.md",
+      14
+    ],
+    [
+      "ra-red.md",
+      14
+    ],
+    [
+      "t-ten.md",
+      14
+    ],
+    [
+      "wil-wz.md",
+      14
+    ],
+    [
+      "job-jus.md",
+      13
+    ],
+    [
+      "m-mar.md",
+      12
+    ],
+    [
+      "mar-moa.md",
+      12
     ]
   ]
 }

@@ -5270,7 +5270,7 @@
 
 >  <i>titi ... n.</i> N.Z. sea-bird, the diving-petrel [Maori]. <i>(1968,NZ Contemp. Dict. Suppl. (Collins),20</i>)
 
->  <i>44. Pterodroma [cookii cookii]<i> (Gray, 1843) <i>Cook's petrel (Titi) </i> <i>Ibid.</i> 27 <i>61. Puffinus griseus </i>(Gmelin, 1789) <i>Sooty Shearwater (Titi) </i> <i>(1970,Annotated Checklist of Birds of NZ,24,1980 ed.</i>)
+>  <i>44. Pterodroma [cookii cookii]</i> (Gray, 1843) <i>Cook's petrel (Titi) </i> <i>Ibid.</i> 27 <i>61. Puffinus griseus </i>(Gmelin, 1789) <i>Sooty Shearwater (Titi) </i> <i>(1970,Annotated Checklist of Birds of NZ,24,1980 ed.</i>)
 
 >  <b>JENKIN</b> There is a Maori saying that when the <i>hakuwai</i> calls, all the <i>titi</i> (muttonbirds) come to the mouth of their burrows and listen. <i>(1970,NZ Mysteries,157</i>)
 
