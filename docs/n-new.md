@@ -2707,7 +2707,7 @@
 
 ### native trout
  
- <i>n.</i> = kokopu [Freshwater <i> Galaxias</i> spp., esp. <i> G. argenteus</i> or <i> G. fasciatus<i/>, KOKOPU.]
+ <i>n.</i> = kokopu [Freshwater <i> Galaxias</i> spp., esp. <i> G. argenteus</i> or <i> G. fasciatus</i>, KOKOPU.]
 
 >  <b>McDOWALL</b> The fourth species in the catch is rarely seen, and is the giant kokopu (<i>Galaxias argenteus</i>), again commonly known as Maori trout or native trout. <i>(1984,NZ Whitebait Book, The,14</i>)
 
