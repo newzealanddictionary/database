@@ -877,7 +877,7 @@
  
  <i>n.</i> Phaethon rubricauda roseotincta , fam. Phaethontidae, a white ternlike seabird of the subtropical region, occas. straggling to NZ. The two red elongated central tail feathers were highly prized by the Maori (see cit. 1946). Also called red-tailed tropic-bird.
 
->  <b>TREGEAR</b> The most valued kinds [of feathers] were tail-feathers of the <i> huia </i> ... and the long red tail-feathers of the <i> amokura<i> (Tropic bird: Phaethon rubricauda). <i>(1904,Maori Race, The,243</i>)
+>  <b>TREGEAR</b> The most valued kinds [of feathers] were tail-feathers of the <i> huia </i> ... and the long red tail-feathers of the <i> amokura</i> (Tropic bird: Phaethon rubricauda). <i>(1904,Maori Race, The,243</i>)
 
 >  <b>ANDERSON</b> <i> amokura</i>, an ocean bird (Phaethon rubricauda), red-tailed tropic-bird: the two long springly feathers of the tail used as plume in head-dress. Amokura is the Maori name: in the Pacific it is tavake, and the Maori has that word, with the usual letter-change, tawake, in an ancient whakatauki (proverb or sententious saying), but that name has otherwise been forgotten in New Zealand, where the bird is found only after storms in the Pacific, and then usually dead on the shore. <i>(1946,Journal of the Polynesian Society,55/151</i>) [NOTES: Andersen Maori Words in English]
 
@@ -1757,7 +1757,7 @@
 
 >  <i>Pipit Anthus novaeseelandiae</i> (GMELIN, 1789) ...<i> New Zealand Pipit A.n. novaeseelandiae</i> (GMELIN, 1789). <i>Auckland Islands Pipit A.n. aucklandicus</i> GRAY, 1862. <i>Antipodes Pipit A.n. steindachneri</i> REISCHEK, 1889. ... OTHER NAMES: <i>Pihoihoi, groundlark, native lark. </i> <i>(1985,Reader's Digest Book of NZ Birds,270</i>)
 
->  <i>246.c. Anthus novaeseelandiae steindachneri</i> Reischek, 1889 <i>Antipodes Pipit <i> <i>(1970,Annotated Checklist of Birds of NZ,65,1980 ed.</i>)
+>  <i>246.c. Anthus novaeseelandiae steindachneri</i> Reischek, 1889 <i>Antipodes Pipit </i> <i>(1970,Annotated Checklist of Birds of NZ,65,1980 ed.</i>)
 
 ### antler fern
  
