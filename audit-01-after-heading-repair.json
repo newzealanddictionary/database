@@ -1,0 +1,98 @@
+{
+  "total_findings": 614,
+  "affected_entries": 260,
+  "safe_fix_candidates": 1,
+  "by_severity": {
+    "HIGH": 339,
+    "MEDIUM": 275
+  },
+  "by_category": {
+    "orphan-closing-html-tag": 268,
+    "sentence-like-heading": 6,
+    "suspicious-long-heading": 2,
+    "unclosed-html-tag": 338
+  },
+  "files_with_findings": 53,
+  "top_files": [
+    [
+      "spa-sys.md",
+      112
+    ],
+    [
+      "c-chi.md",
+      32
+    ],
+    [
+      "w-wen.md",
+      32
+    ],
+    [
+      "wen-wil.md",
+      30
+    ],
+    [
+      "con-cyp.md",
+      25
+    ],
+    [
+      "sa-sho.md",
+      24
+    ],
+    [
+      "sho-spa.md",
+      24
+    ],
+    [
+      "tot-tyr.md",
+      22
+    ],
+    [
+      "bla-bri.md",
+      21
+    ],
+    [
+      "u-und.md",
+      18
+    ],
+    [
+      "k-kea.md",
+      17
+    ],
+    [
+      "pop-pyo.md",
+      17
+    ],
+    [
+      "kiw-kwi.md",
+      14
+    ],
+    [
+      "l-lay.md",
+      14
+    ],
+    [
+      "ra-red.md",
+      14
+    ],
+    [
+      "t-ten.md",
+      14
+    ],
+    [
+      "wil-wz.md",
+      13
+    ],
+    [
+      "m-mar.md",
+      12
+    ],
+    [
+      "mar-moa.md",
+      12
+    ],
+    [
+      "mob-mys.md",
+      11
+    ]
+  ]
+}

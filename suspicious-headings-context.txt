@@ -1,0 +1,306 @@
+
+===========================================================================
+j-jas.md | line 101
+SUSPICIOUS: some other guy, or the jack gets sick of fishing in the same pond.
+---------------------------------------------------------------------------
+        96   
+        97 noun.  
+        98 > These two well-fleshed brown trout, male (jack) on the right and female (hen) on the left, could not have been paying attention to the hazards of the Hutt River. OED sb'30; W3 4a (4) a young male fish) . *(Oct 7, 1963,Evening Post,14/1-3)*  
+        99 > Look at your divorces, most of which are the result of the woman getting involved with *(Oct 17, 1972,NZ Truth,7/1)*
+       100 
+>>>    101 ### some other guy, or the jack gets sick of fishing in the same pond.
+       102   
+       103 noun.  
+       104 > He re-fed the barrels and marched, jaunty with the big jack's long, black-tipped ears trailing behind him ... He felt the weight of the big jack as he walked. ... [193] Roy laid down the gun and the big jack hare, ... *(1977,NZ Short Stories,192)* [NOTES: Mincher (Lazy Sunday)]
+       105 
+       106 ### jack
+       107   
+
+===========================================================================
+j-jas.md | line 113
+SUSPICIOUS: -->P8:606 JACK ... a policeman (ca1865 Br) f. gen Aus s. ca1910[??]
+---------------------------------------------------------------------------
+       108 noun. [EDD 6 Police officer or detective in plain clothes. War. Part. : Jack : cant ca 1865, becoming genl. Austr. sl. ca 1910 pl. Jacks 1. Milit Police Austr and NZ Military 1914-1918 (very rare in sg) 2. hence in NZ cant `the police' - 1932.]  W Ramson: phs. in Aust, I think : usual word John, applied to institutional inspectorial officials, esp. if uniformed.  
+       109 [NOTES: Usu. the jacks (pl.), not freq. and often humorous, = police (man) (cf John).]  
+       110 > **PARTRIDGE** Jacks, the. Military police: Australian and New Zealand  military, 1914-18. (Very rare in singular.) See Jack, n., c. senses. -2. Hence, in New Zealand c. (- 1932), the police. *(1937,Dictionary of Slang,432)*  
+       111 > **PARTRIDGE** The police: New Zealand: since ca. 1910 Nelson Baylis, private letter of 1932. Cf. John, 6. *(1949,Dictionary of the Underworld,359,1961)*
+       112 
+>>>    113 ### -->P8:606 JACK ... a policeman (ca1865 Br) f. gen Aus s. ca1910[??]
+       114   
+       115 noun. a tram inspector  
+       116 [NOTES: ca1950 Wellington F.M. O Brien]
+       117 
+       118 ### jack
+       119   
+
+===========================================================================
+j-jas.md | line 257
+SUSPICIOUS: <i>Native name</i>.- Tieke. <i>Ibid.</i> 1/23  It has become the habit to speak of this bird [<i>C. cinereus</i>] as the Brown Saddle-back; but this is a misnomer, inasmuch as the absence of the `saddle' is its distinguishing feature. I have acordingly adopted the name of Jack-bird, by which it is known among the settlers in the South Island. Why it should be so called I cannot say, unless this is an adaptation of the native name `Tieke', the same word being the equivalent, in the Maori vernacular, of our `Jack'.
+---------------------------------------------------------------------------
+       252 noun.  
+       253 > **BULLER** It has become the habit to speak of this bird as the Brown Saddle-back; but as this is a misnomer inasmuch as its absence of saddle is its distinguishing feature. I have accordingly adopted the name of Jack-bird, by which it is known among the settlers of the South Island. Why it should be so- called I cannot say, unless this an adaptation of the native name `Tieke', the same word being eguivalent in the Maori vernacular, to our `Jack'. *(1873,Birds of New Zealand,23,1888)*  
+       254 > <i>Creadion carunculatus</i>, Gml. Saddle-back, Jackbird, Tieke. *(1885,NZ Journal of Science,42)* [NOTES: T.H. POTTS]  
+       255 > [the SOUTH ISLAND SADDLEBACK] CREADION CINEREUS. (JACK-BIRD.) ... *(1888,Birds of New Zealand,1/19)*
+       256 
+>>>    257 ### <i>Native name</i>.- Tieke. <i>Ibid.</i> 1/23  It has become the habit to speak of this bird [<i>C. cinereus</i>] as the Brown Saddle-back; but this is a misnomer, inasmuch as the absence of the `saddle' is its distinguishing feature. I have acordingly adopted the name of Jack-bird, by which it is known among the settlers in the South Island. Why it should be so called I cannot say, unless this is an adaptation of the native name `Tieke', the same word being the equivalent, in the Maori vernacular, of our `Jack'.
+       258   
+       259 noun.  
+       260 > **McARA** Jackboard: A six-foot-long board (6x2 ins), drilled with two rows of holes of inch-and-a-half diameter spaced alternately three inches apart vertically, and used to lift the arm, with the drifter attached, up the column. The board was put in front of the machine and the sank-end of a long drill-steel placed in the hole just above the underside of the arm; the drill was then lifted upwards from the rear side of the column and the procedure repeated until the correct height was gained. *(1978,Gold Mining at Waihi (Glossary),325)*
+       261 
+       262 ### jacked-up
+       263   
+
+===========================================================================
+j-jas.md | line 336
+SUSPICIOUS: Jackknife, Stabknife, Knifey, Momley Peg, and Throwing the Knife. ... There were generally two players ... who each sought to deflect the point of the pocket knife from certain parts of the body by a flick of the hand in such a way that the blade would stick firmly into the ground. ... Every movement had to be done three times. [172] Typical movements were: (1) Place the open pocket knife (loose) [name of movement] [sic] on the closed knuckles of the right hand, point the knife towards the thumb, then with a quick upward flick of the hand to the left, deflect the point of the knife into the ground.
+---------------------------------------------------------------------------
+       331 ### jackknife
+       332   
+       333 noun. the game stagknife  
+       334 > **SUTTON-SMITH** Stagknife (K-31), a universal game of nineteenth-century childhood, was important because it was played with the most treasured play object of all boys, the pocket knife. Although known in nearly all parts of New Zealand by the name of Stagknife, the game was also known as Bites, *(1972,Folkgames of Children,171)*
+       335 
+>>>    336 ### Jackknife, Stabknife, Knifey, Momley Peg, and Throwing the Knife. ... There were generally two players ... who each sought to deflect the point of the pocket knife from certain parts of the body by a flick of the hand in such a way that the blade would stick firmly into the ground. ... Every movement had to be done three times. [172] Typical movements were: (1) Place the open pocket knife (loose) [name of movement] [sic] on the closed knuckles of the right hand, point the knife towards the thumb, then with a quick upward flick of the hand to the left, deflect the point of the knife into the ground.
+       337   
+       338 noun. a Turk(ish soldier), Turkish soldiers collectively  
+       339 [NOTES: WWI (from Johnny Turk)(cf. Jacky)]  
+       340 > Jacko by the way is the latest name for the Turk. What the origin of it is I could not say. *(Sep 17, 1915,Rangitikei Advocate,8)* [NOTES: Check page, 3 or 8?]  
+       341 > [WW1, Gallipoli] Jacko is a daring enemy and often gives us points. *(Nov 16, 1915,Letter)* [NOTES: 1915 Nov 16 letter in 1965 Malthus ANZAC 138]  
+       342 > (WWI, Egypt) a Turk] `Jacko' had paid us some attention a few days previously, ... *(May 15, 1918,Kia-ora Coo-ee,3/5)*  
+
+===========================================================================
+j-jas.md | line 817
+SUSPICIOUS: In Afrikaans, the name Japie is a diminutive or affectionate form of Jaap or Jacobus.. In everyday use, a japie is a dolt or simpleton. It is often used together with the word "plaas" as in "plaasjapie", which means a yokel or country bumpkin... If the word is South African in origin, "jaapie" would be the wrong spelling. The "a" as in japie is a long vowel.
+---------------------------------------------------------------------------
+       812   
+       813 noun. a South African  
+       814 [NOTES: Letter from Corrie Rademeyer]  
+       815 > I am intrigued by the word "japie", sometimes "jaapie" which is often used in New Zealand for South Africans. I have asked South African expatriates about the word and their theory was that it stemmed from a characteristic pronunciation of "yeah", a word they often use. Some believe it is an ironic pun on "yuppie". *(Mar 25, 1999,Letter,00)*
+       816 
+>>>    817 ### In Afrikaans, the name Japie is a diminutive or affectionate form of Jaap or Jacobus.. In everyday use, a japie is a dolt or simpleton. It is often used together with the word "plaas" as in "plaasjapie", which means a yokel or country bumpkin... If the word is South African in origin, "jaapie" would be the wrong spelling. The "a" as in japie is a long vowel.
+       818   
+       819 abbreviation. [acronym] Just Another Pacific Island State  
+       820 > ...National leader, Don Brash, may have spawned another acronym with his unflattering description of New Zealand in the <i>Australian Financial Review</i>. Running down Kiwi workers, the economy and Government policy, the former banker said he feared New Zealand was turning into "just another Pacific Island state". We just hope japis doesn't stick. *(Aug 20, 2004,Dominion Post,B4)*
+       821 
+       822 ### Jap-pack
+       823   
+
+===========================================================================
+j-jas.md | line 828
+SUSPICIOUS: 305-6 By the time the fish was iced down it could be 10 or even 12 hours. By that time much of it was bruised and scaled, and as a result downgraded from Jap-pack to local snapper when it arrived at the factory.
+---------------------------------------------------------------------------
+       823   
+       824 noun. premium snapper exported whole and chilled to Japan, or of a grade acceptable for export  
+       825 [NOTES: from the polystyrene bin used to pack premium snapper for export to Japan]  
+       826 > **JOHNSON** Two grades of snapper were now listed: premium (generally known as 'Jap-pack') and ordinary.<i>Ibid.</i> *(2004,Hooked,242)*
+       827 
+>>>    828 ### 305-6 By the time the fish was iced down it could be 10 or even 12 hours. By that time much of it was bruised and scaled, and as a result downgraded from Jap-pack to local snapper when it arrived at the factory.
+       829   
+       830 adjective. (of a car) Japanese  
+       831 > Late model $20,000 "Japper" cars still cruise the two-horse town. *(Jun 29, 1998,Dominion,13)*  
+       832 > Yet hundreds of New Zealanders persevere with these cars because they have one thing most Jappers don't : character. *(Aug 4, 2001,Evening Post,27)*
+       833 
+       834 ### jar
+
+===========================================================================
+jas-job.md | line 546
+SUSPICIOUS: the handpiece and section of (part of) shaft being hafted to the blade. The length of the spears varied from (say) 1 metre to something up to 3 or 4 metres, for sounding/probing for swamp gum. ...
+---------------------------------------------------------------------------
+       541 ### jigger
+       542   
+       543 noun.  
+       544 > Kendrick Smithyman jigger or alternatively joker, the top section of a (kauri) gumspear. The `spear' was a metal rod sharpened at the tip ... topped by a wooden handle of a spade or shovel, *(Jun 7, 1988,Personal Communication)*
+       545 
+>>>    546 ### the handpiece and section of (part of) shaft being hafted to the blade. The length of the spears varied from (say) 1 metre to something up to 3 or 4 metres, for sounding/probing for swamp gum. ...
+       547   
+       548 noun.  
+       549 [NOTES: rail]  
+       550 > **HAWES** He came to stand beside where Feefi was sitting on the engine cowl, and put his hand on Feefi's shoulder to steady himself against the rocking of the jugger. *(2000,Dream of Nikau Jam, The,14)*  
+       551 > You had better go on the first jigger. *(Jun 14, 1913,NZ Observer,5)*  
+       552 > The employee in question was proceeding from Aramoho towards Eastown on a "jigger." *(Aug 18, 1917,Wanganui Herald,4)*  
+
+===========================================================================
+jas-job.md | line 732
+SUSPICIOUS: River, New South Wales, in the 'eighties. He spent the off-season in Bourke. He was fond of a glass of beer but was never known to shout. He always drank on his own, so that when the shearers saw anyone go to the bar by himself they always said he was having a  J.W. Hence the saying.
+---------------------------------------------------------------------------
+       727 >  *(Dec 13, 1913,Hutt Valley Independent,3)*  
+       728 > The self-respect that was in him has departed, and knowing not when he will get another, he drinks deep of what he lays his hands on, and deteriorates into a Jimmy Woodser and absorbs his liquid with the flies, and sheds any small remnant of rectitude that he might have had about his clothes.  A new species of Jimmy Woodsir has been reported as having blossomed at a Clutha DRY DISTRICT benefit football match. *(Jul 25, 1908,NZ Truth,162/4/6)*  
+       729 > Jimmy Woodser, Johnny Woodser. Slang. A drink by yourself. It is a common expression up-country in New Zealand, but may be also common in England for all I know. (C.) *(Oct 28, 1933,Press, The,17)* [NOTES: Acland Glossary]  
+       730 > Jimmy Woodser.-A correspondent tells me that James Woods was a shearer on the Darling *(Jan 20, 1934,Press, The,15)*
+       731 
+>>>    732 ### River, New South Wales, in the 'eighties. He spent the off-season in Bourke. He was fond of a glass of beer but was never known to shout. He always drank on his own, so that when the shearers saw anyone go to the bar by himself they always said he was having a  J.W. Hence the saying.
+       733   
+       734 noun.  
+       735 [NOTES: also Jimmy Woodsing below]  
+       736 > A shocking example of "Jimmy Woodsering" was brought under the notice of the police this Wednesday night. A man was found .. so palpably under the influence of drink that he "was dead to the world". *(Sep 14, 1916,Northern Advocate,2)*  
+       737 > A shocking example of "Jimmy Woodsering" as brought under the notice of the Wellington police on Wednesday night... A man was so palpably under the influence of drink that, to use a colloquialism, he was "dead to the world". *(Sep 8, 1916,Stratford Evening Post,4)*  
+       738 > **DEVANNY** Duke preferred to drink alone ...., `Jimmy Woods-ing', as the [West Coast] miners called it. *(1928,Dawn Beloved,307)*
+
+===========================================================================
+jas-job.md | line 831
+SUSPICIOUS: jinker, slightly modified, is sometimes used for moving wooden buildings.
+---------------------------------------------------------------------------
+       826 > The company also boasted a jinker for carrying long or heavy items such as telegraph poles. It was a four wheeled cart pulled by four horses. The jinker could be extended to suit the load... *(Feb 2003,NZ Memories,No. 40/28)*  
+       827 > **HENDERSON** Next day Dick the horse was yoked to the old jinker. *(1965,Open Country Harvest,190)* [NOTES: From 1970 edition]  
+       828 > **HAWKE & SCOTT** Jinkers were another form of transport for logs. and other long loads. *(1985,Early Farm Machinery in NZ,134)*  
+       829 > JinkZ.er (j&ibreve.nkZ.&etilde.r), n. A two-wheeled or four-wheeled contrivance much used in the bush for carrying long trunks of trees.  In the four-wheeled jinker the hind wheels are much larger than the front pair and the two axles are joined by a central longitudinal beam, under which the tree trunk is slung by means of chains. The two-wheeled jinker has a bow-shaped axle, to which one end of the trunk is slung, the other being allowed to drag on the ground. The *(1898,Merriam-Webster Third International,2024)*
+       830 
+>>>    831 ### jinker, slightly modified, is sometimes used for moving wooden buildings.
+       832   
+       833 noun. Nickname for red-head ginger  
+       834 > **HILLIARD** Silk stockings; and Jinner's strides are half-mast. Here and there a hint of lipstick. Pat's with a grouse new girl again. Must be doing a line with her. *(1965,Power of Joy,266)*
+       835 
+       836 ### jinny
+       837   
+
+===========================================================================
+job-jus.md | line 394
+SUSPICIOUS: to <i> Cyttus (Zeus) australis </i>, Richards., family <i> Cyttidae </i>,  which is nearly the same as <i> Zeus faber </i>, the `John Dory' of Europe. Others call <i> C. australis </i> the <i> Bastard Dory </i> (q.v.), and it is also called the <i> Boar-fish </i> (q.v.) and <i> Dollar-fish </i> (q.v.).
+---------------------------------------------------------------------------
+       389 > **SHERRIN** JOHN DORY (<i> Zeus faber </i>). *(1886,Handbook Fishes of NZ,48)*  
+       390 > 7. Portland Island. - Tarakihi, moki, frost-fish, barracouta, king-fish, john-dory, warehou, maomao, parrot-fish, flying-fish, smooth-hound, soldier fish.   <i>Ibid.,</i> 26.  <i> George Sound </i>- John-dory. <i>Ibid.</i> 27. <i> Bligh Sound </i>- John-dory, rock-cod, wrasse, butter-fish. *(1892,TrNZI,24/203)* [NOTES: (Thomson)]  
+       391 > **WILLIAMS** <i> Kuparu </i>, n. <i> zeus faber; John Dory </i>; a fish. *(1892,Dictionary of the NZ Language,79)*  
+       392 > **MORRIS** John Dory, John Dorey ... a fish. This name is applied in New South Wales and Tasmania *(1898,Austral English,223)*
+       393 
+>>>    394 ### to <i> Cyttus (Zeus) australis </i>, Richards., family <i> Cyttidae </i>,  which is nearly the same as <i> Zeus faber </i>, the `John Dory' of Europe. Others call <i> C. australis </i> the <i> Bastard Dory </i> (q.v.), and it is also called the <i> Boar-fish </i> (q.v.) and <i> Dollar-fish </i> (q.v.).
+       395   
+       396 noun. a closely related and possibly identical  fish that is sometimes considered a separate species ( Z. capensis ) and is widely distributed in southern seas, being taken often in some quantity off southern Africa, Australia, and New Zealand  
+       397 > **DOOGUE & MORELAND** JOHN DORY ... <i> Other names: Zeus japonicus </i>; St. Peter's fish; kuparu (Maori). *(1966,Sea Anglers' Guide,213)*  
+       398 > **MORELAND** JOHN DORY [<i> Zeus japonicus </i>] ... Kuparu is a Maori name still in use. *(1967,Marine Fishes,36)*  
+       399 > **NATUSCH** The John Dory (<i> Zeus </i>... ) can shoot out its long tubular mouth to collect fish, ... [etc]. *(1967,Native Animals of NZ,215)*  
+       400 > **WILSON** JOHN DORY Zeus japonicus: A member of the family <i> Zeidae </i>, of which there are at least 6 species in New Zealand waters. Also known as St Peter's fish or kuparu (Maori). *(1981,Fisherman's Bible,129)*  
+
+===========================================================================
+job-jus.md | line 509
+SUSPICIOUS: [sc. shepherds] so much in need/ Was well pronounced `a glorious feed'.
+---------------------------------------------------------------------------
+       504 See: also journey cake (1929 cit. below)  
+       505 > And this, too, to colonials who had known most of them what it was to hunger and thirst after "damper" or "johnnycake" warranted to stay by a man for three days at a stretch! - to long vehemently for Maori hen only three removes from a watertight boot soaked in hair oil! - who knew most of them what it had been to partake of '"Sunday duff " boiled in a kerosine tin. *(Oct 16, 1890,Otago Witness,30)*  
+       506 > **JEWNNINGS** Had dinner on the spot - of Johnny cakes (for our bread had long since failed) sardines - butter & tea &c. *(1880,Diary of an Expedition to the Table Land,7)*  
+       507 > **FERGUSON** And he in less than half-an-hour/ Had such a pile of Johnnie-cake,/ That on the embers he did bake/ ... And went down with a relish high,/ With steaming tea and liver fry; -/ And that by men *(1883,Castle Gay,177)*
+       508 
+>>>    509 ### [sc. shepherds] so much in need/ Was well pronounced `a glorious feed'.
+       510   
+       511 noun. [rhyming slang] LSD  
+       512 > A large number of the terms gathered from the prison were to do with drugs and devices and ways of taking them... Some interesting ones include:.. <i>johnny dip</i> (LSD - rhyming slang for 'trip'). *(Oct 1999,NZWords,2(2) : 2)*
+       513 
+       514 ### Johnny Gee
+       515   
+
+===========================================================================
+job-jus.md | line 577
+SUSPICIOUS: `Jolly' is an English word, meaning to `deceive' and `take down,' and that the position concealed guns which made havoc of the Turks. (2) That `Jolly' is a corruption of an Indian word - a case similar to `Blighty.'  Anyway, who was Johnston? The only facts which seem to be agreed on are that the place was never `Johnston's,' and certainly never `jolly.'
+---------------------------------------------------------------------------
+       572 ### Johnson's Jolly
+       573   
+       574 noun.  
+       575 > From `Walker's': Does anyone know the real origin of the name `Johnston's Jolly,' applied to a certain artillery position on the right of Anzac Front. I have heard two suggestions: (1) That *(Sep 2, 1918,Quick March,11)*
+       576 
+>>>    577 ### `Jolly' is an English word, meaning to `deceive' and `take down,' and that the position concealed guns which made havoc of the Turks. (2) That `Jolly' is a corruption of an Indian word - a case similar to `Blighty.'  Anyway, who was Johnston? The only facts which seem to be agreed on are that the place was never `Johnston's,' and certainly never `jolly.'
+       578   
+       579 phrase. to hongi  
+       580 > **BAYLY** He Joined noses with every one of us. *(1773,Journal of  'Adventure')* [NOTES: 1773 W.Bayly 'Journal of `Adventure' in McNab [?] 2/209]  
+       581 > **McNAB** [Tookee then] introduced [the chief] to me, and after the ceremony of etrouge (joining noses) he *(1908,Historical Records,1/172)*
+       582 
+       583 ### took off his ha-a how ... and put it on my shoulders. In return, I made him a present of an ha-a-how made of green baize decorated with broad arrows.
+
+===========================================================================
+job-jus.md | line 583
+SUSPICIOUS: took off his ha-a how ... and put it on my shoulders. In return, I made him a present of an ha-a-how made of green baize decorated with broad arrows.
+---------------------------------------------------------------------------
+       578   
+       579 phrase. to hongi  
+       580 > **BAYLY** He Joined noses with every one of us. *(1773,Journal of  'Adventure')* [NOTES: 1773 W.Bayly 'Journal of `Adventure' in McNab [?] 2/209]  
+       581 > **McNAB** [Tookee then] introduced [the chief] to me, and after the ceremony of etrouge (joining noses) he *(1908,Historical Records,1/172)*
+       582 
+>>>    583 ### took off his ha-a how ... and put it on my shoulders. In return, I made him a present of an ha-a-how made of green baize decorated with broad arrows.
+       584   
+       585 noun. Any place, building, organisation (esp. phs, a cheap eating-house, hash-house or brothel).  
+       586 [NOTES: (derogatory slang)]  
+       587 > The Lyttelton Stevedores' Union seems to be a pretty strong joint. When a member of the Union is suspended ... *(Oct 10, 1905,NZ Truth,17-1-8)*  
+       588 > **SARGESON** I found the joint that was kept by a Mrs Clegg. *(1946,That Summer,55)*  
+       589 > **McCALLUM** I find one of those [flash] eating places and take the missus and her mother into this joint. *(1963,Half-Gallon Jar,13)*  
+
+===========================================================================
+job-jus.md | line 621
+SUSPICIOUS: 268 The 72-metre <i>Banshu Maru</i> No. 8 began fishing offshore waters in 1979 for a joint venture between Watties and the Japanese fishing company Taiyo, and operations like this provided some fish for local processing and built up New Zealand's offshore fish catch.
+---------------------------------------------------------------------------
+       616   
+       617 noun. meaning particular to a type of fishing operation that existed between the declaration of the  200-mile exclusive economic zone in 1978, and 1986 when the QUOTA MANAGEMENT SYSTEM was introduced; during which foreign fishing vessels entered into business arrangments with New Zealand companies to gain the right to fish the zone.  
+       618 See: New Zealandisation  
+       619 > **JOHNSON** 267 The basic principle was that joint ventures should fish stocks not already being taken by New Zealand fishermen, and not likely to be fished by them in the near future. The fishing of these stocks should require catching capacity and know-how beyond what was available in New Zealand.<i>Ibid.</i> *(2004,Hooked)*
+       620 
+>>>    621 ### 268 The 72-metre <i>Banshu Maru</i> No. 8 began fishing offshore waters in 1979 for a joint venture between Watties and the Japanese fishing company Taiyo, and operations like this provided some fish for local processing and built up New Zealand's offshore fish catch.
+       622   
+       623 noun.  
+       624 > Climbing ferns are much less dominant in New Zealand bush than in tropical rainforest, but mokimoki (<i>Microsorum scandens</i>), <i>Rumohra adiantiformis</i> and thread fern (<i>Blechnum filiforme</i>) are common throughout, while jointed fern (<i>Arthropteris tenella</i>) and mangemange (<i>Lygopodium articulatum</i>) are characteristic of the warmer northern forest. *(2001,NZ Geographic,No. 49/76)*
+       625 
+       626 ### jointy country
+       627   
+
+===========================================================================
+job-jus.md | line 644
+SUSPICIOUS: swamps. Some time after its introduction, the spear came to be fitted with what was called the `joker,' or `toggle'. This was a coil of fine wire, bound round the spear [50] a few inches from the point. It allowed the spear to be thrust into the ground with the minimum of resistance, there being no `drag' on the shaft. It is said that the forerunner of the `joker' was discovered by accident. A digger, pushing his spear into the ground, found that it had penetrated a boot-eyelet, and was surprised to find that, instead of forming an obstruction, the spear penetrated the ground more easily; the coil of fine wire was devised as an improvement. An experienced digger could detect at once, by the feel, and the resistance met by the spear, whether he had struck timber, a stone or gum.
+---------------------------------------------------------------------------
+       639   
+       640 noun.  
+       641 > **REED** After that chance discovery every spear was equipped, at a few inches from the point, with a coil of fine wire, known as `the joker', securely fixed. [to enable the spear to go into the ground easier, and traces of bodies touched to be brought to the surface for examination]. *(1948,Gumdigger, The,50)* [NOTES: [also in Reed Story of Kauri Gum - check]]  
+       642 > **REED** The gum-spear, a slender, rapier-like instrument, fitted with an ordinary spade handle, varied in length from about three feet for use in shallow ground, to twenty-five or more for working deep *(1972,Gumdiggers, The,49)*
+       643 
+>>>    644 ### swamps. Some time after its introduction, the spear came to be fitted with what was called the `joker,' or `toggle'. This was a coil of fine wire, bound round the spear [50] a few inches from the point. It allowed the spear to be thrust into the ground with the minimum of resistance, there being no `drag' on the shaft. It is said that the forerunner of the `joker' was discovered by accident. A digger, pushing his spear into the ground, found that it had penetrated a boot-eyelet, and was surprised to find that, instead of forming an obstruction, the spear penetrated the ground more easily; the coil of fine wire was devised as an improvement. An experienced digger could detect at once, by the feel, and the resistance met by the spear, whether he had struck timber, a stone or gum.
+       645   
+       646 noun. person,  the usual NZ term for bloke, fellow, chap, cove, etc (usu. used by and about male humans, but occas. of animals, and occas. (? from ca 1970) of and by women), cp bloke, cove (cf sport 1897, a follower of sport).  
+       647 See: also Kiwi joker, ordinary joker  
+       648 [NOTES: [AND now chiefly Aust and NZ 1. fellow 1810 2. transf (dog) etc 1914.] See also Kiwi joker. Baker NZ Slang (1941) does not mention it. cf 1947 Beattie E.R 66 [commenting on `Character'] When I heard such a [runholder] described as `a character', I took it as meaning eccentricity ..... A man who played practical jokes was `a joker'.]  
+       649 > joker: man *(Jul 2000,Internet - see Notes)* [NOTES: From <i>N.Z. English to U.S. English Dictionary</i> at http://nz.com/NZ/Culture/NZDic.html]  
+       650 > "You don't want to go in there, mate," warned a passing drunk. "Why not?" I asked. "They're all jokers." "What do you mean 'jokers'?" I asked. "Jokers ... you know, transvestites." *(Jan 14, 1995,Listener (New Zealand Listener),64)*  
+
+===========================================================================
+job-jus.md | line 774
+SUSPICIOUS: <i>Ibid.</i> 244 J.T. John Thomas, euphemistic name for penis
+---------------------------------------------------------------------------
+       769 ### JT
+       770   
+       771 abbreviation. John Thomas (penis)  
+       772 > **BEARDSLEY** Get up now, and she pulls the sheet from his loins, smiles at drooping J.T. and flicks him gently. *(1984,Blackball 08,126)*
+       773 
+>>>    774 ### <i>Ibid.</i> 244 J.T. John Thomas, euphemistic name for penis
+       775   
+       776 abbreviation. [initialism] John Tamihere  
+       777 > Now JT is gone, odds are it'll be a righty, Damien O'Connor, who gets promoted. *(Nov 13, 2004,Listener (New Zealand Listener),23)*
+       778 
+       779 ### jube
+       780   
+
+===========================================================================
+no-nzx.md | line 1883
+SUSPICIOUS: not know the Brighton tram was up them...
+---------------------------------------------------------------------------
+      1878 
+      1879 >  <b>FULLARTON</b> I can't tell excreta from clay where strategy is concerned. <i>(1944,Troop Target,121(<i>et pass.</i>)</i>)
+      1880 
+      1881 >  ... poor young android Americans from the new-clear warship <i>Truxton</i> who wouldn't know shit from clay if it was hurled in their faces by every little cunty ship-girl between the Bay of Islands and the Bluff ... <i>(1984,Islands,33/3</i>) [NOTES: (Wedde `Fast History)]
+      1882 
+>>>   1883 ### not know the Brighton tram was up them...
+      1884  
+      1885  <i>phr.</i> ... till it rang its bell and people started getting off
+      1886 
+      1887 >  <b>McGILL</b> <i>wouldn't know the Brighton tram was up them till it rang its bell and people started getting off</i>, preceded by `so tight', meaning very mean with money, but could as well be used to mean slow-witted; former meaning quoted in Stevan Eldred-Grigg's <i>Oracles and Miracles. </i> <i>(1988,Dictionary of Kiwi Slang, A,125</i>)
+      1888 
+      1889 ### not know whether one is on one's arse or elbow
+
+===========================================================================
+wen-wil.md | line 2730
+SUSPICIOUS: what's that got to do with the price of eggs?
+---------------------------------------------------------------------------
+      2725 ### what's new in the zoo?
+      2726   
+      2727 phrase. an elaboration of the exclamatory greetings <i>What's new? What's the news?</i> (CCR notes: in 1939 the expression was well established to become the title of a bit song `What's New?'  
+      2728 [NOTES: ca1959 Sep 29 Wellington adolescents cf P: <i>What's new?</i> Army coll.: 1939+; also WF]
+      2729 
+>>>   2730 ### what's that got to do with the price of eggs?
+      2731   
+      2732 phrase.  
+      2733 > **McGILL** <i>what's that got to do with the price of eggs? </i>challenging the relevance of some remark; Australians prefer `fish' to `eggs'. *(1988,Dictionary of Kiwi Slang, A,122)*
+      2734 
+      2735 ### whatu
+      2736   
