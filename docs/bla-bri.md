@@ -5318,7 +5318,7 @@
 
 >  <b>HAMILTON</b> ...the teeth used all round the coast as ornaments for necklaces were from the blue shark (<i> Carcharias brachyurus </i>) <i>(1908,Fishing and Sea-Foods,30</i>)
 
->  <b>WILLIAMS</b> <i> Matawha, ... Carcharias brachyurus, blue shark.<i> <i>Ibid.</i> 525 <i> Tuatini, Carcharius brachyurus, blue shark. </i> <i>Ibid.</i> 207 <i> Mango pounamu,(blue shark), ...</i> <i>(1917,Dictionary of the Maori Language,223</i>)
+>  <b>WILLIAMS</b> <i> Matawha, ... Carcharias brachyurus, blue shark.</i> <i>Ibid.</i> 525 <i> Tuatini, Carcharius brachyurus, blue shark. </i> <i>Ibid.</i> 207 <i> Mango pounamu,(blue shark), ...</i> <i>(1917,Dictionary of the Maori Language,223</i>)
 
 >  <b>HUTTON</b> 120. CARCHARIAS BRACHYURUS. Gunth. Blue Shark. <i>(1872,Fishes,75</i>)
 
