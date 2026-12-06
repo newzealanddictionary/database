@@ -2,7 +2,8 @@
 
 Thank you for helping improve the New Zealand Dictionary Centre Database.
 
-You do **not** need to know Git, GitHub commands, Python, or MkDocs to suggest a new entry. The preferred pathway for most contributors is to submit a **GitHub Issue** containing the proposed entry and supporting evidence. A maintainer can then review, edit, and add the entry to the dictionary.
+You do **not** need to know Git, GitHub commands, Python, or MkDocs to suggest a new entry. The preferred pathway for most contributors is to submit a When you are ready to submit or update an entry,
+[open a GitHub Issue](https://github.com/newzealanddictionary/database/issues/new) containing the proposed entry and supporting evidence. A maintainer can then review, edit, and add the entry to the dictionary.
 
 ## Lexicon editing
 
