@@ -4,6 +4,11 @@ Thank you for helping improve the New Zealand Dictionary Centre Database.
 
 You do **not** need to know Git, GitHub commands, Python, or MkDocs to suggest a new entry. The preferred pathway for most contributors is to submit a **GitHub Issue** containing the proposed entry and supporting evidence. A maintainer can then review, edit, and add the entry to the dictionary.
 
+## Lexicon editing
+
+For guidance on editing dictionary entries, Markdown, and historical quotations, see
+[Lexicon Editing Guide](LEXICON-EDITING-GUIDE.md).
+
 ---
 
 ## 1. Before suggesting a new entry
