@@ -1626,7 +1626,7 @@
  
  <i>phr.</i> to hurry off; to decamp (cf. scale v.) [ca1938 (among schoolchildren)]
 
->  <b>McGILL</b> <i>skate </i> phr. do a skate <i> to disappear hurriedly; aka</i> skate off; <i>eg `Potts figured there was trouble brewing and did a skate.' c. 1925.</i> - phr. <i>go for a skate</i> a fall, mistake, failure, blunder or dismissal; eg `If he doesn't shape up soon he'll go for a skate.' -<i> skate over/around</i> to avoid, move over or blur something disconcerting; eg `She's always skating around the question, never really answering directly.' NZA. <i>(1988,Dictionary of Kiwi Slang, A,103</i>)
+>  <b>McGILL</b> <i>skate </i> phr. do a skate <i> to disappear hurriedly; aka</i> skate off; <i> e.g. `Potts figured there was trouble brewing and did a skate.' c. 1925.</i> - phr. <i>go for a skate</i> a fall, mistake, failure, blunder or dismissal; eg `If he doesn't shape up soon he'll go for a skate.' -<i> skate over/around</i> to avoid, move over or blur something disconcerting; eg `She's always skating around the question, never really answering directly.' NZA. <i>(1988,Dictionary of Kiwi Slang, A,103</i>)
 
 ### do a Taranaki
  
